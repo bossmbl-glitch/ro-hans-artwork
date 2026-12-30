@@ -1,0 +1,154 @@
+{
+  "source": "hauserJr/coffee-surviors",
+  "sourceCommit": "9d8a8a5744627c3b937b49a2f166ea566c03bc88",
+  "status": "partial-coffee-fallback-not-hans-image-verified",
+  "candidateMatched": 2067,
+  "verified": 24,
+  "files": [
+    {
+      "path": "assets/icons/ab_adoramus.png",
+      "size": 517,
+      "sha256": "ee71194fe8efbce1bcce502f255ca24d925f38d86504b1a00b94a32e50ddcb96",
+      "gitBlob": "1d7fe6eeb15d45c4e2c5a85f4a0b31f125882619"
+    },
+    {
+      "path": "assets/icons/ab_ancilla.png",
+      "size": 534,
+      "sha256": "55023a3c1d23bd428d59e340d1d5a633469754e36e8bbccdee1dddd0dd1717eb",
+      "gitBlob": "cc332c4760d0734bdb23f527ffa9746c26a885c5"
+    },
+    {
+      "path": "assets/icons/ab_canto.png",
+      "size": 510,
+      "sha256": "dd426541b745c3e04e276c6d0181b565d987c348ddb895051f060f114fda0910",
+      "gitBlob": "bd378010d0a544471480f9ae9d55446239e06805"
+    },
+    {
+      "path": "assets/icons/ab_cheal.png",
+      "size": 530,
+      "sha256": "5c34b944447b7a6eba68216c8b1069cecbf11a481f06c494213e00daec26f72e",
+      "gitBlob": "4ad3858b8886ce149766125a98f7c786d22c041a"
+    },
+    {
+      "path": "assets/icons/ab_clementia.png",
+      "size": 479,
+      "sha256": "570b6f49db820bf5805504e41901dc3144740b6731efdce784d91bc8658319ec",
+      "gitBlob": "7611d47af877bbfd6bb6335ee22ea4c1a6236615"
+    },
+    {
+      "path": "assets/icons/ab_convenio.png",
+      "size": 494,
+      "sha256": "b8c5e37c99cebb9c41ef631b371cb7cee3186afdf8df447a43e41a54b04c0998",
+      "gitBlob": "df64f280d32508f6ec5fc110766cefbde134a17b"
+    },
+    {
+      "path": "assets/icons/ab_duplelight.png",
+      "size": 486,
+      "sha256": "228bac1cb035e86d3679c9cce436103216a55a957d507e255117c787c946e40e",
+      "gitBlob": "62d96d3dfc270cfc24deb0d50a1bf27b275bcf9c"
+    },
+    {
+      "path": "assets/icons/ab_epiclesis.png",
+      "size": 475,
+      "sha256": "675261f94cb86aa3404b6007f0459013e87b3f6e4887a4989dcfba2f4d3df511",
+      "gitBlob": "f16df0fcfa08e1542f371095372e53f4130933dd"
+    },
+    {
+      "path": "assets/icons/ab_eucharistica.png",
+      "size": 467,
+      "sha256": "053d1b91a140540fd06f6d212100ca93245d70a02b77199bd46e9cc72842b051",
+      "gitBlob": "f549959b29df301d640fd6eb1e8f8349c4fb1a6c"
+    },
+    {
+      "path": "assets/icons/ab_expiatio.png",
+      "size": 549,
+      "sha256": "7dc6186068bda4207ea5f1776ff30d36d856d720851c307452096483e22a7aad",
+      "gitBlob": "4a81d63e77a471b69227f0ff7acbcd938d097747"
+    },
+    {
+      "path": "assets/icons/ab_highnessheal.png",
+      "size": 505,
+      "sha256": "e0cbe3f6c8e70a746df60ec97514835ae5119326a773f99df5060f47b8bc6048",
+      "gitBlob": "513ac1a17d1a7048a93d12e26b675320931e85c7"
+    },
+    {
+      "path": "assets/icons/ab_judex.png",
+      "size": 434,
+      "sha256": "1843bf6186264741bc3be0c452d6bb019bcc1f7e633735275ca981ee7ef22cbf",
+      "gitBlob": "57243f3e9a1b626af34bb039ee64a224f27ffd8b"
+    },
+    {
+      "path": "assets/icons/ab_laudaagnus.png",
+      "size": 482,
+      "sha256": "492733241fcadb51a7d9d286f6e9e2f6e2721fa29b0171f680154b4ebfe06741",
+      "gitBlob": "abb28aacb2d80447a3785311838dc813ec400e4f"
+    },
+    {
+      "path": "assets/icons/ab_laudaramus.png",
+      "size": 467,
+      "sha256": "5b55a82816be5d4de025d78d3c2938aab1040dc892f04dd9aad00185f18476f4",
+      "gitBlob": "9cec04cdcc00df5cc541dea22d231199234c8a65"
+    },
+    {
+      "path": "assets/icons/ab_offertorium.png",
+      "size": 545,
+      "sha256": "f1377d1861a6eecd2f2ac05418100f88275a961e29ad779be4c98976269f7314",
+      "gitBlob": "88a29e5746abfa5ed0032282ef912d515b90df1a"
+    },
+    {
+      "path": "assets/icons/ab_oratio.png",
+      "size": 426,
+      "sha256": "79ec2ce33edcc669668be53a45b837e553e0bd1f9d805f4dc72a63a597bcfd84",
+      "gitBlob": "d0a989fdf3b02613c29c370f25c7319ae991d302"
+    },
+    {
+      "path": "assets/items/1101.png",
+      "size": 260,
+      "sha256": "af654794d854cf9d56cb9c3d407c1e5ec1e0c8853775fd2c84079bc90e616136",
+      "gitBlob": "d46d64ae2dcfd4366b56a6a5b03f480fad273cca"
+    },
+    {
+      "path": "assets/items/1101_art.png",
+      "size": 4030,
+      "sha256": "31c4bb708117b954ad777115e55be5b68e21907f9ec28bce8d453e60673ae393",
+      "gitBlob": "73cf4f7c967e777f9853fb8659d18af0a34e1bce"
+    },
+    {
+      "path": "assets/items/1104.png",
+      "size": 316,
+      "sha256": "882c495269977ea714fdf37b64577a27fd657a5649936d597cb18d08bf3d2b43",
+      "gitBlob": "81aedc656bb68863b3a8785e757039da6a7d8e77"
+    },
+    {
+      "path": "assets/items/1104_art.png",
+      "size": 3990,
+      "sha256": "cc3d7ae90da810c811e40ce27369b99faa6154b26f4793880a2e50a242545a40",
+      "gitBlob": "732e273d741e361a55ece7223dcd8ed3522a3048"
+    },
+    {
+      "path": "assets/cards/4001.png",
+      "size": 74643,
+      "sha256": "bcb83c0a5fae7ddcd903b2821a4e32de2ec1f68a5518d0614954f89d10f8a049",
+      "gitBlob": "081a0c87b65acf2a67f0a2afb0860e3c234c26bb"
+    },
+    {
+      "path": "assets/cards/4002.png",
+      "size": 76845,
+      "sha256": "40e0c23fbc74f33dae057663cb0ac34cafdb1f6252d86e7fdc4bd9b8eead8b2f",
+      "gitBlob": "fb9b331acfd81041b567bf6e16e4d7ae80f4b704"
+    },
+    {
+      "path": "assets/cards/4003.png",
+      "size": 75062,
+      "sha256": "c1a1418410d8f3aed237a1315d93c2162911712d49bed5eef188ea7ab2b8885b",
+      "gitBlob": "df15fce9f0760e6d16565ea7f6b10b08b27f6414"
+    },
+    {
+      "path": "assets/cards/4004.png",
+      "size": 45779,
+      "sha256": "799b2360683a7173064794c41a8bc73046507f27a4dba068142ea7ca5f58b642",
+      "gitBlob": "5bc7a4a29c13896aef6cbe4709853e27c3e05d52"
+    }
+  ],
+  "failures": []
+}
