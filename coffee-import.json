@@ -3,7 +3,7 @@
   "sourceCommit": "9d8a8a5744627c3b937b49a2f166ea566c03bc88",
   "status": "partial-coffee-fallback-not-hans-image-verified",
   "candidateMatched": 2067,
-  "verified": 24,
+  "verified": 144,
   "files": [
     {
       "path": "assets/icons/ab_adoramus.png",
@@ -148,6 +148,726 @@
       "size": 45779,
       "sha256": "799b2360683a7173064794c41a8bc73046507f27a4dba068142ea7ca5f58b642",
       "gitBlob": "5bc7a4a29c13896aef6cbe4709853e27c3e05d52"
+    },
+    {
+      "path": "assets/icons/ab_praefatio.png",
+      "size": 460,
+      "sha256": "9e1197ec64dfba718ef390f47d1ab8a55e9885defed081cd6eeb1c0dd20a2fe7",
+      "gitBlob": "7a7a0dbda90476404c4c59002d09566517f2cb4d"
+    },
+    {
+      "path": "assets/icons/ab_renovatio.png",
+      "size": 506,
+      "sha256": "ebbf975dd1097abb82aac0e4e0a2029ebfcc2c2466312ad110d7666137f3468b",
+      "gitBlob": "cfb37aa6270edda5f36835b019233802f635f258"
+    },
+    {
+      "path": "assets/icons/ab_secrament.png",
+      "size": 551,
+      "sha256": "66a6843796aac5664fe5ef547128b674b82831c507583cdd50e32621eb1bf83b",
+      "gitBlob": "086b9e155db709b87fc92c62f2b8542fafd0d8aa"
+    },
+    {
+      "path": "assets/icons/ab_silentium.png",
+      "size": 478,
+      "sha256": "13badaa41b9bb7e6576b907b72bef28b62bff51904bbbfb86f49527e3bc08e47",
+      "gitBlob": "3143a62bea42274406ce9c7c22707e3a4eb50018"
+    },
+    {
+      "path": "assets/icons/ab_vituperatum.png",
+      "size": 541,
+      "sha256": "6faf2c10360c01f6beeeded626d2057fc332c610d223098d5a26343c2e74b075",
+      "gitBlob": "854b1903683a67c8c1bea1a614805850b004cd95"
+    },
+    {
+      "path": "assets/icons/abc_abyss_dagger.png",
+      "size": 604,
+      "sha256": "22d17f0b8063647bc0d7eaa552a843cfddaa6cfb7b35bd7724a727521e008385",
+      "gitBlob": "fea5725edf1d57209369d1e91713d27ae716829d"
+    },
+    {
+      "path": "assets/icons/abc_abyss_flame.png",
+      "size": 608,
+      "sha256": "6133a79dce1514e91e974be19e108aea0747a026f54784d6ff6016637c123994",
+      "gitBlob": "f92e7a0aaa917f2acba4edf2f8294f56dffcd9d0"
+    },
+    {
+      "path": "assets/icons/abc_abyss_slayer.png",
+      "size": 559,
+      "sha256": "0ed738a5f1d3ef887ac0e09222738cd3f434f453120c090f1a960a0f93d8b968",
+      "gitBlob": "47cd4694cd0b236a7564f12dc0816bfc3475f6ba"
+    },
+    {
+      "path": "assets/icons/abc_abyss_square.png",
+      "size": 629,
+      "sha256": "7143cb5c9bfda4a60a030e87677b28c4a465fc05870acda3d5ae534d0a42f16f",
+      "gitBlob": "03c4d28c38a12d0103d90b8c140f96329f241ce5"
+    },
+    {
+      "path": "assets/icons/abc_abyss_strike.png",
+      "size": 556,
+      "sha256": "5875827976e704b1856d4b0cc6c5468262a9393307b57c66d5161f7c3e5fa5b1",
+      "gitBlob": "ac219e6d093f51aa5724862c7cb95f0b27c13b04"
+    },
+    {
+      "path": "assets/icons/abc_chasing_break.png",
+      "size": 591,
+      "sha256": "c0c5c299d26152a7626f23284fbf537b5ac5d21fff55007b53271eef2ce0e78b",
+      "gitBlob": "789fbe5405c7a0b130e7016b1bcb8e03c3cee8e8"
+    },
+    {
+      "path": "assets/icons/abc_chasing_shot.png",
+      "size": 612,
+      "sha256": "db8ffe512f18c6b9d2c851f67062ddef5d46dd42eae675c771f7e4c4376f5afc",
+      "gitBlob": "d82fa94050a8409deb730c07c3edf3ba5975f02b"
+    },
+    {
+      "path": "assets/icons/abc_dagger_and_bow_m.png",
+      "size": 545,
+      "sha256": "c4473e31bc4590ba31ec15e73836762282c046516cec68c001d44b7e77666530",
+      "gitBlob": "506e21d67c3d15acfedb8eb479efc7cac76a2e12"
+    },
+    {
+      "path": "assets/icons/abc_deft_stab.png",
+      "size": 581,
+      "sha256": "3e701acfef2d7b4b0c1bbed4eab8e02b57a3132d387ae7173a765be50b4341da",
+      "gitBlob": "c4e5f3d246ab7d56508e7ff39acdb78a151f0bec"
+    },
+    {
+      "path": "assets/icons/abc_frenzy_shot.png",
+      "size": 475,
+      "sha256": "17edcf197343ac3418a8f4d26d2c62ccc306df4b070db7b914042e1e8bb35eb1",
+      "gitBlob": "bccce4de84d5a9bee8cff3d42b4fc1d8a8fe14ee"
+    },
+    {
+      "path": "assets/icons/abc_from_the_abyss.png",
+      "size": 641,
+      "sha256": "1e96c641bca413962bcea45c00cd2ad6c745a2a27d3d76c4ccfbe9f3c857ac61",
+      "gitBlob": "48f4ab7ac978e25ea46a4f4b9820b8c6a0e21ac8"
+    },
+    {
+      "path": "assets/icons/abc_hit_and_sliding.png",
+      "size": 577,
+      "sha256": "0896c37d28a546a100f57f97f0c5440bb449acc0adcf2e8206b4b081055c6abc",
+      "gitBlob": "4e072c852ed188cdc9c8b0855faa19063d32b464"
+    },
+    {
+      "path": "assets/icons/abc_strip_shadow.png",
+      "size": 620,
+      "sha256": "e7267daf9153042b5e95df05e152fd7976af4f38cf15e94518b06e12103efa26",
+      "gitBlob": "797ca24bba7d9e9958b756db0c6a402a7090fcc0"
+    },
+    {
+      "path": "assets/icons/abc_unlucky_rush.png",
+      "size": 500,
+      "sha256": "71ffd8611801a6bc527b0ad86d9a5e2415ae362b50b36725ab03597b2994e051",
+      "gitBlob": "8c36c8e2db41fb1e85cd3b4cdc9c815513517901"
+    },
+    {
+      "path": "assets/icons/ac_arcaneshot.png",
+      "size": 412,
+      "sha256": "a61aa563a0abbfa9509b5531cf3c71f251c54be7c81b92b209055bb8f1001af4",
+      "gitBlob": "d945917504ca1d856d963bb64f4e49c79e9947da"
+    },
+    {
+      "path": "assets/icons/ac_arrowrain.png",
+      "size": 397,
+      "sha256": "d2c0bff54871b5b94453f63d0df5bd08463717adb7b15d1e86183f4904807c48",
+      "gitBlob": "f9a16187cd684f3604c82798ace32cb123e5d470"
+    },
+    {
+      "path": "assets/icons/ac_chargearrow.png",
+      "size": 404,
+      "sha256": "c004a45eca06fc367e14187990bfca270ef14b9717d216990e6d894badd31fff",
+      "gitBlob": "fcd16e7e890c29acc6b47e59c731fa5a28eb958c"
+    },
+    {
+      "path": "assets/icons/ac_concentration.png",
+      "size": 317,
+      "sha256": "c2d7866973fc95269422dab5d0f83cfdd1cc98e1f94cefe2e580caaa268f2666",
+      "gitBlob": "61d8357fca2777e76a4a8a2efb5f1ba1a8241f66"
+    },
+    {
+      "path": "assets/icons/ac_double.png",
+      "size": 420,
+      "sha256": "f999e2abd26339a92a76931cb5cd3216fe6069857605ed7ac5a944e6463b5db4",
+      "gitBlob": "19410154674e74d53443a38344b9299c9548a691"
+    },
+    {
+      "path": "assets/icons/ac_firearrow.png",
+      "size": 399,
+      "sha256": "bd4e4737648ac0dc7ecc482894f3680450eca7c0e1f29b5d1930ddb72e3b73c0",
+      "gitBlob": "42c45c79d80c9e061d523fad3986120d03522c44"
+    },
+    {
+      "path": "assets/icons/ac_makingarrow.png",
+      "size": 333,
+      "sha256": "1c94c29b826739459e4a78458299d394d75d5b874808dde0ea9e5a6e7f9d50b3",
+      "gitBlob": "ed7dcf5df8eaa0f72ede797d0189aa14bfdcfdcf"
+    },
+    {
+      "path": "assets/icons/ac_owl.png",
+      "size": 331,
+      "sha256": "ab498d50e0759aa55ea42bcd64cca6f24ab420f3daee2633b9aacedefa5dfd2b",
+      "gitBlob": "1c172b0eea1fc047d87a0a7f885e05555a90d153"
+    },
+    {
+      "path": "assets/icons/ac_retreat.png",
+      "size": 389,
+      "sha256": "11cedd1c105eb968a216b79045c631d1d58fb71790688c28db8f19d2325b0cba",
+      "gitBlob": "0dff95aeaf19e554bb3c0cec1a9d1047c6568544"
+    },
+    {
+      "path": "assets/icons/ac_shower.png",
+      "size": 448,
+      "sha256": "856cbdf2ac459c2691eddf3525f53c88332fd075a02988e661f4c3a154f4c419",
+      "gitBlob": "f078fbe73f52674dcbfd1b87575c66fce8600fa9"
+    },
+    {
+      "path": "assets/icons/ac_vulture.png",
+      "size": 405,
+      "sha256": "d30f4c8d51a48f2988c031e77fc4013ee496b56fb95751d8662cd051e826b8a8",
+      "gitBlob": "5d5c3f2ae428259e81ba87d2a86509f44f7e5573"
+    },
+    {
+      "path": "assets/icons/acc_ore_1.png",
+      "size": 718,
+      "sha256": "d7576265810786458cced759bd24448daa15a026e2693dbd6a559a545a3a09c2",
+      "gitBlob": "e7d61be7f74adc3281f15431df3be71c8afd89b4"
+    },
+    {
+      "path": "assets/icons/acc_ore_2.png",
+      "size": 593,
+      "sha256": "b73da2f4b8557ed442fd52966febb0b1b09cd4e421b8934c6017a12d9fc30474",
+      "gitBlob": "488214415472353a31bb82eb94e437bdcc96a095"
+    },
+    {
+      "path": "assets/icons/acc_ore_3.png",
+      "size": 737,
+      "sha256": "59030cf3c04a43b6af5511781fda9f36f1b48b362a869c0faf1ac47ee02091ac",
+      "gitBlob": "d81bbaf37a94d1bd228441e62ba29b145ed11257"
+    },
+    {
+      "path": "assets/icons/acc_ore_4.png",
+      "size": 758,
+      "sha256": "fbbef1a19a36b51861f3f14bca750925386bb1a08faad7b11b690ed244e032d2",
+      "gitBlob": "9b78404dbc07c2f3e2cd2e0533b68b75358dbd23"
+    },
+    {
+      "path": "assets/icons/acc_stone_1.png",
+      "size": 710,
+      "sha256": "6c190eda290b9e084772fcf34dc5a14da974004fab5b04749b70f8f758a928ef",
+      "gitBlob": "050c3b2af172e17eb70dfddfb3862f20945fe266"
+    },
+    {
+      "path": "assets/icons/acc_stone_2.png",
+      "size": 733,
+      "sha256": "dccafcbb84a72a14890b64a2e87c2d3ef442ead611c10d15f8981accaab2d355",
+      "gitBlob": "3e1218e0c45bec714bac18e68be8df62cb15826f"
+    },
+    {
+      "path": "assets/icons/acc_stone_3.png",
+      "size": 758,
+      "sha256": "dc2a0f75c65de73497cb5f4f1d712c4a902ea9ef4782d549a183e03c843c7da5",
+      "gitBlob": "e1bb03b1ab080a0651c57753a94c45a2b6fc5ffa"
+    },
+    {
+      "path": "assets/icons/acc_stone_4.png",
+      "size": 794,
+      "sha256": "f413048b8fa95a19fc4ea0b3939fb5a64cac63176a7921e995e88864ac0814b0",
+      "gitBlob": "cfde97c597fd43c2dc1421e5359b737ad4990d01"
+    },
+    {
+      "path": "assets/icons/ag_all_bloom.png",
+      "size": 602,
+      "sha256": "15467c20dd5c9ef9ec16485795be10cdf92935f6ed92b12ccd5aaeda167a8e8c",
+      "gitBlob": "c140a000af4ac64f0d18f171ef7169b505c8e960"
+    },
+    {
+      "path": "assets/icons/ag_astral_strike.png",
+      "size": 604,
+      "sha256": "d1428b90084a3ca65c09fe8dc7ec96da0bab1edb825eb10df18a479dc29c428b",
+      "gitBlob": "7a9cf6ca5a9ff94acfb5e869508c64b4d06fc988"
+    },
+    {
+      "path": "assets/icons/ag_climax.png",
+      "size": 607,
+      "sha256": "72df912bd7dfef23727e696988aeeea0c5c48b0350ca0369de8bb72079a0facd",
+      "gitBlob": "1b41fa271c38255ee191593b4cd65b7619ab8a0d"
+    },
+    {
+      "path": "assets/icons/ag_crimson_arrow.png",
+      "size": 577,
+      "sha256": "777569c6682a8e63f83fc7bf69187a2c8b6f6ae49cd88c3eb8dffcac4662b0bb",
+      "gitBlob": "31ada7ebf36ea3f52a66062b8b3e7b1ca0b27c26"
+    },
+    {
+      "path": "assets/icons/ag_crystal_impact.png",
+      "size": 560,
+      "sha256": "2cbe0c3466f4fc8cd318d6cd0e0e781d7d1c26e73e02806cd54ade3cce03ef15",
+      "gitBlob": "4fbd75f2aa07ed73f8d2f0ee925d7b1357f1de38"
+    },
+    {
+      "path": "assets/icons/ag_deadly_projection.png",
+      "size": 670,
+      "sha256": "882bb968e5857b0ef7cc77bc4511926426b634d5951049af3c05dcc855700fa9",
+      "gitBlob": "2205d14152a783affb66f87ac79025be0c442e64"
+    },
+    {
+      "path": "assets/icons/ag_destructive_hurricane.png",
+      "size": 591,
+      "sha256": "7aa526179cb7380a429826838f77937c8e21bce3c9f2c24cd974d59af86fabca",
+      "gitBlob": "1fdbf321f180137a6466153be2d23610209beaee"
+    },
+    {
+      "path": "assets/icons/ag_energy_conversion.png",
+      "size": 663,
+      "sha256": "f733f7938cb396521cf909d9fc09fcf4ccd0d0445e8b48977d33395029293275",
+      "gitBlob": "94d9dda64539a23572e4dbf0e4316568f5fc94f6"
+    },
+    {
+      "path": "assets/icons/ag_floral_flare_road.png",
+      "size": 580,
+      "sha256": "b832aa63230e18fccfe2f727d91e5e16546ad3d0da7a184e6ed69c0a3ec7a984",
+      "gitBlob": "65fef82a390a0cab668fe57cd701201ef57402fc"
+    },
+    {
+      "path": "assets/icons/ag_frozen_slash.png",
+      "size": 528,
+      "sha256": "80f592ef2a6c249516d707382ba27c5cd229489643ef1a153a97ecdf2d2849e0",
+      "gitBlob": "e35e32dc11de02f7e8732820df05ca9ea2a419ae"
+    },
+    {
+      "path": "assets/icons/ag_mystery_illusion.png",
+      "size": 617,
+      "sha256": "80a2b26fd75499706ee2afe4072a32a0c1595073f16fd9f58b7a649283045af5",
+      "gitBlob": "b85cdd1ac8f905acaaaff1401d47ce24d51d59f9"
+    },
+    {
+      "path": "assets/icons/ag_rain_of_crystal.png",
+      "size": 549,
+      "sha256": "36139191acb6d26b8adf40502af16b2aaed294dd2a5ae1808dc47933157bd2a1",
+      "gitBlob": "02db85b8550a97733c692f38f1e4fa28aab6d7f7"
+    },
+    {
+      "path": "assets/icons/ag_rock_down.png",
+      "size": 578,
+      "sha256": "85d9771bdd80fab235a37d0fa9e35c43d86f56854655247e9cf11c9e1f398caa",
+      "gitBlob": "7c6ce6aabeccd437ea08d00b64eee1f66ec30ce6"
+    },
+    {
+      "path": "assets/icons/ag_soul_vc_strike.png",
+      "size": 622,
+      "sha256": "7997b40ffa48335db5d6cfe9ba476c611620d665f3aef23dbba09588ac29e9bc",
+      "gitBlob": "f0da0c0d3fceedbe7aced816d6d7fddf2c5a79f2"
+    },
+    {
+      "path": "assets/icons/ag_storm_cannon.png",
+      "size": 557,
+      "sha256": "98e9c4ede5322d306e4f73b7f3d8d0c1b4a80a53571dfd2fee8f603666abdcb6",
+      "gitBlob": "2da0a3f40ca95618ace2e56ecfdef5bf4bfc8e7d"
+    },
+    {
+      "path": "assets/icons/ag_strantum_tremor.png",
+      "size": 541,
+      "sha256": "ab205ee5c137d52edee858d2101f63de2805ab9a93af8934fd7a8f8ee03b9391",
+      "gitBlob": "f3bed80fe73f3eeeb9a42b8b98eefd70dbcdb89d"
+    },
+    {
+      "path": "assets/icons/ag_tornado_storm.png",
+      "size": 577,
+      "sha256": "1420223b7e53509729fe6a648b1a6e1fbf01893b0a5787d3433552509cc5fd2c",
+      "gitBlob": "a8d4b3169b292ed2be0b511402b584b714fa93e5"
+    },
+    {
+      "path": "assets/icons/ag_twohandstaff.png",
+      "size": 594,
+      "sha256": "0426ae3dffdb38b7568ba9455f64c14a0e8bc73932baaf67f8c66f6037802c99",
+      "gitBlob": "6807274d589baa8bf05d36ef5571d93c0021f7fb"
+    },
+    {
+      "path": "assets/icons/ag_violent_quake.png",
+      "size": 631,
+      "sha256": "41958a4601a209c2c9c99a1cdb4ab7f3d30a60f0e930999fff21202f084fc078",
+      "gitBlob": "9bd887d089b8d794907a1ac3d1bbafe6769a4516"
+    },
+    {
+      "path": "assets/icons/al_angelus.png",
+      "size": 339,
+      "sha256": "eaf2c450da598e60d627e989cf2112f6ad6c05d0dcfc32178ee39a1503f7f2b4",
+      "gitBlob": "c3160a35ed13ef19e5318692f3735d7cc8e4cfd0"
+    },
+    {
+      "path": "assets/icons/al_blessing.png",
+      "size": 353,
+      "sha256": "9ebb9279b48ca6dd71b0653b3a315ab4c2f6311de5a7bbda01eb38f6fc2f466e",
+      "gitBlob": "a167036eab6d5b21c6c27079d35ba18abd060d00"
+    },
+    {
+      "path": "assets/icons/al_crucis.png",
+      "size": 364,
+      "sha256": "ee63526fd2483c5128bc50bb5ddfb76c913280580bcc47377f7d6cf08d287f02",
+      "gitBlob": "c77a154768bee6e5ff91024b2442d69ffbda9105"
+    },
+    {
+      "path": "assets/icons/al_cure.png",
+      "size": 345,
+      "sha256": "9315df9fba284738261c8d464e79b4d6eb8e10a54ca703ccbd6b058eeb233d12",
+      "gitBlob": "f523a5fd78ad327c13f8734ec284ffa3e450fb5c"
+    },
+    {
+      "path": "assets/icons/al_decagi.png",
+      "size": 338,
+      "sha256": "5b4a4673481f0c9a560ec9c9830e812f4b041873c61a4897d70f0acf34df4b37",
+      "gitBlob": "2586bab84a36b687a53ed1ce5ab9aac404f73e7a"
+    },
+    {
+      "path": "assets/icons/al_demonbane.png",
+      "size": 313,
+      "sha256": "b78379ceddfef6f1c6aa14d4e6f77621df953706a6db7403cc0db64e41a34832",
+      "gitBlob": "4e57bbd9eb7858db6b16ab0e583c447e29631d35"
+    },
+    {
+      "path": "assets/icons/al_dp.png",
+      "size": 340,
+      "sha256": "ed373d03c9dcad7b8988f2d4db723af5aaac60b9a20e82aa9eb81ba3197b9848",
+      "gitBlob": "ad94ce93b33a38e1bc203512b9fd26682fbd666a"
+    },
+    {
+      "path": "assets/icons/al_heal.png",
+      "size": 355,
+      "sha256": "4cb00f57f134bfdb8a8afd790a1cf564ccb67446428d77e18358d09df5907e48",
+      "gitBlob": "18f54c404034ebcf50334961dbfad012d3a40b24"
+    },
+    {
+      "path": "assets/icons/al_holylight.png",
+      "size": 368,
+      "sha256": "b6f85218a18438fbff67f1440c64429c4fa7f62a06d040efade337b6b29b0a93",
+      "gitBlob": "285717285798b73fcf39cf0985ee334a4e9fecbe"
+    },
+    {
+      "path": "assets/icons/al_holywater.png",
+      "size": 315,
+      "sha256": "b397ad0e33236e7decaeab977738c0d042aba0a39676c319434acf92c2bcf536",
+      "gitBlob": "d0b5ebae3fdb524ef57032de990f65d4bfcf8fba"
+    },
+    {
+      "path": "assets/icons/al_incagi.png",
+      "size": 337,
+      "sha256": "46b4ef1f8dae487bfeb1b46a682429a357bb1d288aacb105d0995224c9ded60e",
+      "gitBlob": "f3e6ff0acafb891c29a27a75bcd3cedef98a9727"
+    },
+    {
+      "path": "assets/icons/al_pneuma.png",
+      "size": 324,
+      "sha256": "1944e41ca9af6c16e647b728bd413e6b6f9001f6f184a9e4608587ef0546407c",
+      "gitBlob": "f521b35adce91d0cf95de7066fb8147fe8814f35"
+    },
+    {
+      "path": "assets/icons/al_ruwach.png",
+      "size": 376,
+      "sha256": "a8221a40df3fae758af8bbe7fa5febe106aff9fb9e99f80c2f3f22d781c83031",
+      "gitBlob": "3d0edb45ace156d8962d8c2c22ceb107f4d230f5"
+    },
+    {
+      "path": "assets/icons/am_acidterror.png",
+      "size": 439,
+      "sha256": "faf7d82d17b733e0002f4d1f3a91f52116e7a94d57616f4aedbf7546f5ada784",
+      "gitBlob": "abaee349d842a142c4f6736ff72a4e087ba9d5e5"
+    },
+    {
+      "path": "assets/icons/am_axemastery.png",
+      "size": 316,
+      "sha256": "a3633f566c8f7ca84867cb3b723b2ad141cfad081c9ecea50008fea978189660",
+      "gitBlob": "7ab6cd7f091da237a2774edcb1685b6552e3b708"
+    },
+    {
+      "path": "assets/icons/am_berserkpitcher.png",
+      "size": 485,
+      "sha256": "a8818067ed98a0d61b2478ef4d9eba412526ff14a2b736dc168baa8ea264bcde",
+      "gitBlob": "6a4cbe12032ee29588d177116a081132a7c06bd9"
+    },
+    {
+      "path": "assets/icons/am_bioethics.png",
+      "size": 383,
+      "sha256": "154309381cc0f85453793a91ebb3a0fa56508781755cb015e158bf820e4edbfb",
+      "gitBlob": "d17fdc17189ea29f09be2b420f824c5e91b92217"
+    },
+    {
+      "path": "assets/icons/am_biotechnology.png",
+      "size": 349,
+      "sha256": "7723451a01669a90162597b1f183565bbcc684fe49a8be57b95c68881176894e",
+      "gitBlob": "e1927f6643f9d2c6bf168b8aa7b49306a38f5d79"
+    },
+    {
+      "path": "assets/icons/am_callhomun.png",
+      "size": 412,
+      "sha256": "01f4bf952afc3199669b9de1bd88c09cc25459e2569487106b07369a65b8f8e9",
+      "gitBlob": "b6e405e879e2a9be82aa05502c66f26f36698efd"
+    },
+    {
+      "path": "assets/icons/am_cannibalize.png",
+      "size": 398,
+      "sha256": "a74b8e87b3b3d32ca56beac2f3e4a3ed456794c30783335c0044230be7b493ad",
+      "gitBlob": "e869bc0a14fbb7592a8fa216e77285000037f507"
+    },
+    {
+      "path": "assets/icons/am_cp_armor.png",
+      "size": 363,
+      "sha256": "c1a0bebf4bfc584c2f28291456cdf510e3997eb6c81b78a3dfd052bab5727496",
+      "gitBlob": "3fcc7c1adbd8c17d9f8d619f6459a441709dc528"
+    },
+    {
+      "path": "assets/icons/am_cp_helm.png",
+      "size": 366,
+      "sha256": "e5773b2dac1f01ae30959fd01971698ac686e152846a42619ebb43f01a4c0737",
+      "gitBlob": "c83ecb00eca8405d549a22e5ac57229ec38a32a2"
+    },
+    {
+      "path": "assets/icons/am_cp_shield.png",
+      "size": 355,
+      "sha256": "bc2aed1c52d452bac058736c27ecb25ab623e855c92cb339a92299a9ffec07dc",
+      "gitBlob": "236fed6ae5d314dcfc01b9ed9125777b18be835f"
+    },
+    {
+      "path": "assets/icons/am_cp_weapon.png",
+      "size": 344,
+      "sha256": "658fccdff07075ccae0c9c5211e6e163c0ad16b7889390e37100b322028a497c",
+      "gitBlob": "18a8d7f143fe2a9aca034a9d7c2e5ae328b4ac56"
+    },
+    {
+      "path": "assets/icons/am_createcreature.png",
+      "size": 393,
+      "sha256": "6408c52147771e3c007f3d76beaf37f9bf6666dd3f690e913d7e42c96fc3b5f3",
+      "gitBlob": "d03df6cba55d519d21720f8b483d5d802059db01"
+    },
+    {
+      "path": "assets/icons/am_cultivation.png",
+      "size": 405,
+      "sha256": "56692896bea944a3577372edab1a0a83de37d4586b21f832f5a53bcb22879ff4",
+      "gitBlob": "82fb002635552e16b8c0a363b0d5f73dfff04cf2"
+    },
+    {
+      "path": "assets/icons/am_demonstration.png",
+      "size": 434,
+      "sha256": "653fbc95e0a2e635954cd9c60b6dd5dd2d1ec61f52c5710036472f12befb0c4f",
+      "gitBlob": "a0c9ed5a6f63830be70e542a47003fe52cb8ddd3"
+    },
+    {
+      "path": "assets/icons/am_drillmaster.png",
+      "size": 375,
+      "sha256": "5d3a78222c55a05d2b4a29ddb929c83d24eb401cd2eace6731b28630099999a0",
+      "gitBlob": "4f2510b9fb3b92e0c5e27e932e56e6ad82aff10b"
+    },
+    {
+      "path": "assets/icons/am_flamecontrol.png",
+      "size": 358,
+      "sha256": "37df8d6d95b698db451b1482bcd87a7ea7d18ce35f2a4df943d5624315633373",
+      "gitBlob": "2f590c0eda6989517ab9d279ac037b48d59ac3f3"
+    },
+    {
+      "path": "assets/icons/am_healhomun.png",
+      "size": 374,
+      "sha256": "800d8c2e21b2b2017731edf052bdb6cb07efa22dfd8ae90d0ab1e1009c368ee1",
+      "gitBlob": "8ea0ab351785420e13cc0c368447f9e054229da7"
+    },
+    {
+      "path": "assets/icons/am_learningpotion.png",
+      "size": 404,
+      "sha256": "75faa3f7aa42ea47a8135da91d9f67c8fdcee1b4b8461ac16b472ebede7a61af",
+      "gitBlob": "a78f948718f0aea929c5b684788c0677196b71ad"
+    },
+    {
+      "path": "assets/icons/am_pharmacy.png",
+      "size": 417,
+      "sha256": "e43a9325b3069a1fcb88bcde230f0b6d2c0ba9fa885d0c07c511391c79808917",
+      "gitBlob": "5bd920be123b89da130b35a9138f1e7d6d323182"
+    },
+    {
+      "path": "assets/icons/am_potionpitcher.png",
+      "size": 403,
+      "sha256": "63b37d8b1e612842b167ef79d310a7e0ed409ea84f136756bdfd37bfcccbc5a0",
+      "gitBlob": "f384d0cb7e06cb599282b747830a2072c61c3095"
+    },
+    {
+      "path": "assets/icons/am_rest.png",
+      "size": 330,
+      "sha256": "025c7868d6de828c1c719ded7b91a81ae969a0c2f2ff86c01ea6d2680e9e57c1",
+      "gitBlob": "07011b24110c8f683c6607dfec23d8f3c6f54623"
+    },
+    {
+      "path": "assets/icons/am_resurrecthomun.png",
+      "size": 409,
+      "sha256": "e1813526f64ce4276d349bac0f31c240c071096edddd3a3088ddb3805caea311",
+      "gitBlob": "1b4e3e76a17c3f27a69bf5d8bf9f2e1cf0e60d1b"
+    },
+    {
+      "path": "assets/icons/am_twilight1.png",
+      "size": 472,
+      "sha256": "9db0cd1f2d1ad032508c8ad9f8e6947bddde1945b26a617a3fe8d553082e3bc3",
+      "gitBlob": "4d10885e3efec0a8132fadbad768ea33eb86a132"
+    },
+    {
+      "path": "assets/icons/am_twilight2.png",
+      "size": 474,
+      "sha256": "04591879a616b5f5ac9ecc634bee5c15568fa24b70bb28eb4fd95227ad73ed23",
+      "gitBlob": "6aa851cbd3f97b1f28cfd001c05d2fe943eac445"
+    },
+    {
+      "path": "assets/icons/as_cloaking.png",
+      "size": 301,
+      "sha256": "73db20980f530ab0c5865016f8c0676492b534c56acdd3cde17ebd195eba771f",
+      "gitBlob": "46ad971b453c1962c455c332aff6ddacb575e3b1"
+    },
+    {
+      "path": "assets/icons/as_enchantpoison.png",
+      "size": 389,
+      "sha256": "f5952c0172758ef1ee662bff53c33636cf6d9b85591bb3c661899ae2851c54b2",
+      "gitBlob": "4f962cb1aeb32e2b4bc1e28665f16295624ab72d"
+    },
+    {
+      "path": "assets/icons/as_grimtooth.png",
+      "size": 376,
+      "sha256": "18851c4ce059c4a540fbe3dd595878e6618e8d412717b89bcc4269fbca487004",
+      "gitBlob": "de7326020ffec89935f56bb49a21ba5318c5a425"
+    },
+    {
+      "path": "assets/icons/as_katar.png",
+      "size": 352,
+      "sha256": "096313f7fb8beadfe86172895ba875728e4a8074ea69d018ba4c1b94da2678d7",
+      "gitBlob": "e4437e16f8f4879633f829650216ee41f6e17655"
+    },
+    {
+      "path": "assets/icons/as_left.png",
+      "size": 338,
+      "sha256": "f5eeda8ea813f6b59f4e2cbcceb6792c004024c7f29320813f3a3682d75c6c50",
+      "gitBlob": "7ff88fe1b4aa5dd5b08543c2bf775df5931f602d"
+    },
+    {
+      "path": "assets/icons/as_poisonreact.png",
+      "size": 387,
+      "sha256": "e05ffc88da618b5f72a9e31c31151477517e6f0c93d50b2cab4c9633e4237843",
+      "gitBlob": "8f5df08ca33f12a5a62a9eb735d564ba4c9ed4d3"
+    },
+    {
+      "path": "assets/icons/as_poisonzone.png",
+      "size": 368,
+      "sha256": "a19161fa32d6dfc208024226b1abf8cc3b47d925cc1834fada221553c07cdd36",
+      "gitBlob": "25daee8545322c60d8ff1bc6a7ace06a3ef2ad63"
+    },
+    {
+      "path": "assets/icons/as_refpoison.png",
+      "size": 387,
+      "sha256": "e05ffc88da618b5f72a9e31c31151477517e6f0c93d50b2cab4c9633e4237843",
+      "gitBlob": "8f5df08ca33f12a5a62a9eb735d564ba4c9ed4d3"
+    },
+    {
+      "path": "assets/icons/as_right.png",
+      "size": 341,
+      "sha256": "3a7c21f34f48809106d9d00497345877cb79b07f683d4f57d4d2d7a24dc15fb5",
+      "gitBlob": "a141525ddfdad1012b7dd32b6e24ea9c75082cab"
+    },
+    {
+      "path": "assets/icons/as_sonicaccel.png",
+      "size": 429,
+      "sha256": "8f8180c7ceaec44e1d3a0ca2bafa0bd99a7b4fdbf3c2098d25e90e807a9b2e98",
+      "gitBlob": "fdaae07051c1f7c4f82da27d92060c094df82825"
+    },
+    {
+      "path": "assets/icons/as_sonicblow.png",
+      "size": 426,
+      "sha256": "3f8ffd04164ed49fb7687d2850abd6c581c2aad567eb55012d9f4deb9e3aaade",
+      "gitBlob": "d150ae1559bf45d82df149067fb1f0a7ffde77eb"
+    },
+    {
+      "path": "assets/icons/as_splasher.png",
+      "size": 376,
+      "sha256": "b00e8c2712db3729ad14aa5891a81ecfa63f6f38b36b340c2e40886243a203ec",
+      "gitBlob": "77cc599f69d00f6736e190e6827cb21855b46ba2"
+    },
+    {
+      "path": "assets/icons/as_venomdust.png",
+      "size": 368,
+      "sha256": "a19161fa32d6dfc208024226b1abf8cc3b47d925cc1834fada221553c07cdd36",
+      "gitBlob": "25daee8545322c60d8ff1bc6a7ace06a3ef2ad63"
+    },
+    {
+      "path": "assets/icons/as_venomknife.png",
+      "size": 570,
+      "sha256": "b21c3f59a09990f76801449fcca7299f33497c1700778e779a99e0690b2bdcdf",
+      "gitBlob": "6ca6c08a1fa3c8ea2c26b2d67e12b7fa276885a1"
+    },
+    {
+      "path": "assets/icons/asc_breaker.png",
+      "size": 327,
+      "sha256": "ff814b1bc95e3c82046bdfd93aef429e994e65708e0d894f9227b627cb72a4ed",
+      "gitBlob": "825b71ca741856d9cf991450539ba07aaa21db23"
+    },
+    {
+      "path": "assets/icons/asc_cdp.png",
+      "size": 412,
+      "sha256": "66a309c964477c2a601c3e4a84c21a15344274af5b299cee0f02b4d7837616c6",
+      "gitBlob": "7c526c5d859dce01fbebc4b061eeb6520a1dc1f1"
+    },
+    {
+      "path": "assets/icons/asc_edp.png",
+      "size": 320,
+      "sha256": "85d0744acb2f58ff04aba56d6b37492f94ae972a64fbcd469f9f526ae8ff8bf6",
+      "gitBlob": "7667beb5576098dd17bed850b3bd7117bd28076c"
+    },
+    {
+      "path": "assets/icons/asc_enchantpoison.png",
+      "size": 320,
+      "sha256": "85d0744acb2f58ff04aba56d6b37492f94ae972a64fbcd469f9f526ae8ff8bf6",
+      "gitBlob": "7667beb5576098dd17bed850b3bd7117bd28076c"
+    },
+    {
+      "path": "assets/icons/asc_hallucination.png",
+      "size": 339,
+      "sha256": "62682f6a58839d2e842a7e7eae58c4f95444669a518555f18021dfae6d3a497a",
+      "gitBlob": "2294004f7cc3741b41556f041eaa8f334d1c27f2"
+    },
+    {
+      "path": "assets/icons/asc_katar.png",
+      "size": 336,
+      "sha256": "897b65648b928d6e4be206b62d71d743943dbd7834d6aee347500ee998290fa7",
+      "gitBlob": "203d051887e29718ab67c3f5fc3e0b2d4fc4ba6c"
+    },
+    {
+      "path": "assets/icons/asc_meteorassault.png",
+      "size": 375,
+      "sha256": "47f7baf62d2fb7b5b2e52c449fb87ff918e47e249d1f1fb8e87a8ff52c267397",
+      "gitBlob": "f3de38a0fa79c2da7937d32b6c34c8b55c803282"
+    },
+    {
+      "path": "assets/icons/at_aero_crash.png",
+      "size": 454,
+      "sha256": "c631e52bb181dd30af694226c95d63f4316d15232ac43dc00e69ce261672939b",
+      "gitBlob": "b401b4775e720505c5b0007805270fc4b656abd8"
+    },
+    {
+      "path": "assets/icons/at_aero_sync.png",
+      "size": 454,
+      "sha256": "c631e52bb181dd30af694226c95d63f4316d15232ac43dc00e69ce261672939b",
+      "gitBlob": "b401b4775e720505c5b0007805270fc4b656abd8"
+    },
+    {
+      "path": "assets/icons/at_alpha_claw.png",
+      "size": 536,
+      "sha256": "b50a7b646f5355d882ebe93619bf1d46f0f356fae992bc4fdf4fec805a079c56",
+      "gitBlob": "a25251ada92345e64c26034765d4987a739059e7"
+    },
+    {
+      "path": "assets/icons/at_alpha_phase.png",
+      "size": 538,
+      "sha256": "3585a323d7bef2be1983984f48c193350db84bce80938711e5a1245106b90249",
+      "gitBlob": "07147f1f2d24a3d7b69d05fcc42dcf2398b89148"
+    },
+    {
+      "path": "assets/icons/at_apex_phase.png",
+      "size": 623,
+      "sha256": "30483e1cb45270ddc62556f93f09a0d2ae7204804d41b355d21653a847fc4df8",
+      "gitBlob": "d07e70ebd41c914460f999c2e47fb6776611fd76"
     }
   ],
   "failures": []
