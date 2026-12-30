@@ -1,9 +1,9 @@
 {
   "task": "D76",
   "source": "HANS public artwork; supplied authorized PNG archive",
-  "status": "partial",
-  "count": 948,
-  "total_bytes": 3651514,
+  "status": "complete",
+  "count": 1240,
+  "total_bytes": 4825349,
   "files": [
     {
       "path": "assets/items/1111.png",
@@ -6640,6 +6640,2050 @@
       "size": 449,
       "sha256": "529e76b90b61e3cc836b9f5aa15aaf342c18126d80e950634a94c05227ebbcb5",
       "git_blob_sha1": "18b1ba64b5714ac1273d9bdc4845011520d12044"
+    },
+    {
+      "path": "assets/items/2636_art.png",
+      "source": "https://ro-hans.com/assets/items/2636_art.png",
+      "size": 3781,
+      "sha256": "24cdde258163033db195a1638ccf1c3b1f7dbca890b11dbc300afca088f5100f",
+      "git_blob_sha1": "56b0fea4ed7e84ef1d2e41a900d837665de3f784"
+    },
+    {
+      "path": "assets/items/2637.png",
+      "source": "https://ro-hans.com/assets/items/2637.png",
+      "size": 417,
+      "sha256": "5db7ac39d1c2d93fe404845c19e6a66656622257cde02142064102c6fa9439d1",
+      "git_blob_sha1": "9745a4e85450709391cd973fcd53115f72e6e36b"
+    },
+    {
+      "path": "assets/items/2637_art.png",
+      "source": "https://ro-hans.com/assets/items/2637_art.png",
+      "size": 3976,
+      "sha256": "4f944152845afd00e99dcf2b7683d7a655612baa72ffdf1abc816bd392136b58",
+      "git_blob_sha1": "c5dea57cccb3c0c8fee176cf2f7fef96dd551b8e"
+    },
+    {
+      "path": "assets/items/2638.png",
+      "source": "https://ro-hans.com/assets/items/2638.png",
+      "size": 704,
+      "sha256": "94d5cb0ae3a83d615f6e3d11ae6c7bee28c0a7e355cd6b301fbf315242610d35",
+      "git_blob_sha1": "07188c2be1df6dedd7e0c91c15aeffa4b22843a0"
+    },
+    {
+      "path": "assets/items/2638_art.png",
+      "source": "https://ro-hans.com/assets/items/2638_art.png",
+      "size": 9274,
+      "sha256": "cfa5fe2307cca5e4cbbe20871ba10382f1882e901ff7ea2b3df6285a24cdba4f",
+      "git_blob_sha1": "25ad5bf163c4b6fe3440ce9a948d51ee29452226"
+    },
+    {
+      "path": "assets/items/2639.png",
+      "source": "https://ro-hans.com/assets/items/2639.png",
+      "size": 715,
+      "sha256": "0ceaec2becb0585d4607faa2b5558dadf8b8a309287b2125df522ec7f1d95985",
+      "git_blob_sha1": "609b22c75fd907eec85d1211226fc4cff9a863f2"
+    },
+    {
+      "path": "assets/items/2639_art.png",
+      "source": "https://ro-hans.com/assets/items/2639_art.png",
+      "size": 9454,
+      "sha256": "5eb2139495e933670c13ec75a8a295c76b4f3704086ba0f84c77dc8b9793a1c6",
+      "git_blob_sha1": "7308888fbe80e74d491f8d9d279734915f636e77"
+    },
+    {
+      "path": "assets/items/2645.png",
+      "source": "https://ro-hans.com/assets/items/2645.png",
+      "size": 699,
+      "sha256": "7c2957fe369bd5ea7ea44d4374f98eb0e7e3e6ed8870eefdb8ffe041f7b7300f",
+      "git_blob_sha1": "33a0e9f09bb61dd8a68839a905961e20b3d9b6b0"
+    },
+    {
+      "path": "assets/items/2645_art.png",
+      "source": "https://ro-hans.com/assets/items/2645_art.png",
+      "size": 5401,
+      "sha256": "b812f6a9698596cb5af32e24f49dcbdc7e76026c9b5bf550285fd6740acd5763",
+      "git_blob_sha1": "f9dfbd7db6aee7a38dd7c78bec753afc35d5c6b1"
+    },
+    {
+      "path": "assets/items/2647.png",
+      "source": "https://ro-hans.com/assets/items/2647.png",
+      "size": 576,
+      "sha256": "453140ed1a4a57a30457f7c1a75a9a57f0b37a7164af18758bd65b8a1972b9db",
+      "git_blob_sha1": "8d8138795a29987e947441e3a52de202903b5645"
+    },
+    {
+      "path": "assets/items/2647_art.png",
+      "source": "https://ro-hans.com/assets/items/2647_art.png",
+      "size": 6328,
+      "sha256": "18ab2223099ad0f4aeb59efb1c92ab0d65be2b83f6bf128fb1487cf4cc0ccfac",
+      "git_blob_sha1": "3462bc202352766832b87c68eefc988d5f6880ca"
+    },
+    {
+      "path": "assets/items/2648.png",
+      "source": "https://ro-hans.com/assets/items/2648.png",
+      "size": 693,
+      "sha256": "e352b70fce9524491790ed9475f31de76e56248dfe32f7365c5f4dd852dd8cf3",
+      "git_blob_sha1": "3cdb1eeba2e018ab7d22868946f45707c5a09256"
+    },
+    {
+      "path": "assets/items/2648_art.png",
+      "source": "https://ro-hans.com/assets/items/2648_art.png",
+      "size": 5141,
+      "sha256": "d16939fff525ad50be1bb25683203ac525ccbaf519d3e3147f5e3f8c6d1efe6b",
+      "git_blob_sha1": "6a764e308c03b645e6806984fbfcca336af40551"
+    },
+    {
+      "path": "assets/items/2649.png",
+      "source": "https://ro-hans.com/assets/items/2649.png",
+      "size": 545,
+      "sha256": "78e0fef1ffa63583f7c8280994a107ad36c10244d5bffdf99d0a78f214a8a167",
+      "git_blob_sha1": "3071d6acd51f5253c0ad9f550c5ff379c89a2fef"
+    },
+    {
+      "path": "assets/items/2649_art.png",
+      "source": "https://ro-hans.com/assets/items/2649_art.png",
+      "size": 4587,
+      "sha256": "c93ba8a0db67b95d6b65c0f2e3deab541efb3f437ea8fba075942d764d458a3e",
+      "git_blob_sha1": "34d2a593c33a5bfcd7dd743b0857862999daccdf"
+    },
+    {
+      "path": "assets/items/2654.png",
+      "source": "https://ro-hans.com/assets/items/2654.png",
+      "size": 771,
+      "sha256": "2df05c639958f9e0019dd3b0aed640d13bcc8e0c79022ebf57de2c61a9ef165c",
+      "git_blob_sha1": "b7f05608b5d17d46c5d5ccc1c32f253cb1babf67"
+    },
+    {
+      "path": "assets/items/2654_art.png",
+      "source": "https://ro-hans.com/assets/items/2654_art.png",
+      "size": 4367,
+      "sha256": "6267cccf48cf054ca55589e8c6d51213e5d50a442e163d366122f447d900d9c9",
+      "git_blob_sha1": "e43e606c1f4b7d45063cd24826bc0f60ad573c7e"
+    },
+    {
+      "path": "assets/items/2664.png",
+      "source": "https://ro-hans.com/assets/items/2664.png",
+      "size": 500,
+      "sha256": "d6a9419cf9dab973a8c413d68d15a1b482ac8c30814cf10525b1aea22877b50b",
+      "git_blob_sha1": "bd3ef34978205f9f3ba0125412db4cb8694dfa50"
+    },
+    {
+      "path": "assets/items/2664_art.png",
+      "source": "https://ro-hans.com/assets/items/2664_art.png",
+      "size": 6744,
+      "sha256": "d9ce7fa652982bd178ad739e88c7fe83aa184e222d72715cc10b5f72ffba1f1e",
+      "git_blob_sha1": "0afb15b34609aa2626f99862b3bb89d9576ab06a"
+    },
+    {
+      "path": "assets/items/2666_art.png",
+      "source": "https://ro-hans.com/assets/items/2666_art.png",
+      "size": 5952,
+      "sha256": "717197f5644482fd30b0975aa589be713601e904076c5f60a0c0c42c9c4b6c90",
+      "git_blob_sha1": "c12c6284f22bb0a3fe5abb620e21de7313334e04"
+    },
+    {
+      "path": "assets/items/2675.png",
+      "source": "https://ro-hans.com/assets/items/2675.png",
+      "size": 449,
+      "sha256": "529e76b90b61e3cc836b9f5aa15aaf342c18126d80e950634a94c05227ebbcb5",
+      "git_blob_sha1": "18b1ba64b5714ac1273d9bdc4845011520d12044"
+    },
+    {
+      "path": "assets/items/2675_art.png",
+      "source": "https://ro-hans.com/assets/items/2675_art.png",
+      "size": 3781,
+      "sha256": "24cdde258163033db195a1638ccf1c3b1f7dbca890b11dbc300afca088f5100f",
+      "git_blob_sha1": "56b0fea4ed7e84ef1d2e41a900d837665de3f784"
+    },
+    {
+      "path": "assets/items/2677.png",
+      "source": "https://ro-hans.com/assets/items/2677.png",
+      "size": 757,
+      "sha256": "e3c630e2a7b5c0142ae2623fa60b833181de15cfc47a945832f19ec2c28e6ee3",
+      "git_blob_sha1": "481e9111baadeab5c33f0d23311a4492710f488f"
+    },
+    {
+      "path": "assets/items/2677_art.png",
+      "source": "https://ro-hans.com/assets/items/2677_art.png",
+      "size": 6821,
+      "sha256": "91437e13d0ca2cf7672eb1bca34f1b1c0ce8fdefe1dfa378b36138bc235b9148",
+      "git_blob_sha1": "c280781ad9e9b760883b2cec75aa33cd45b28182"
+    },
+    {
+      "path": "assets/items/2680.png",
+      "source": "https://ro-hans.com/assets/items/2680.png",
+      "size": 757,
+      "sha256": "e3c630e2a7b5c0142ae2623fa60b833181de15cfc47a945832f19ec2c28e6ee3",
+      "git_blob_sha1": "481e9111baadeab5c33f0d23311a4492710f488f"
+    },
+    {
+      "path": "assets/items/2680_art.png",
+      "source": "https://ro-hans.com/assets/items/2680_art.png",
+      "size": 6821,
+      "sha256": "91437e13d0ca2cf7672eb1bca34f1b1c0ce8fdefe1dfa378b36138bc235b9148",
+      "git_blob_sha1": "c280781ad9e9b760883b2cec75aa33cd45b28182"
+    },
+    {
+      "path": "assets/items/2683.png",
+      "source": "https://ro-hans.com/assets/items/2683.png",
+      "size": 417,
+      "sha256": "5db7ac39d1c2d93fe404845c19e6a66656622257cde02142064102c6fa9439d1",
+      "git_blob_sha1": "9745a4e85450709391cd973fcd53115f72e6e36b"
+    },
+    {
+      "path": "assets/items/2683_art.png",
+      "source": "https://ro-hans.com/assets/items/2683_art.png",
+      "size": 3976,
+      "sha256": "4f944152845afd00e99dcf2b7683d7a655612baa72ffdf1abc816bd392136b58",
+      "git_blob_sha1": "c5dea57cccb3c0c8fee176cf2f7fef96dd551b8e"
+    },
+    {
+      "path": "assets/items/2700_art.png",
+      "source": "https://ro-hans.com/assets/items/2700_art.png",
+      "size": 10161,
+      "sha256": "52dc030cda73df88494f360f71c7a9da3324627096d76b0700b78a976a91d828",
+      "git_blob_sha1": "658f19659782ca6b670d4772ca9bd965b92d3a4e"
+    },
+    {
+      "path": "assets/items/2708_art.png",
+      "source": "https://ro-hans.com/assets/items/2708_art.png",
+      "size": 8542,
+      "sha256": "f97e1effbe627d92674c2fe281bd1aa947380302157df0b08cc9e23da96872c7",
+      "git_blob_sha1": "96762f0907dbbc13c528934044fb13a85128be16"
+    },
+    {
+      "path": "assets/items/2718.png",
+      "source": "https://ro-hans.com/assets/items/2718.png",
+      "size": 884,
+      "sha256": "d135c606aba14f1c8dc240206a1e4e11237ac61b633eb556288f85c9c14417ba",
+      "git_blob_sha1": "4be9047a0928c155f6f70ad95ab65a0e58160d92"
+    },
+    {
+      "path": "assets/items/2718_art.png",
+      "source": "https://ro-hans.com/assets/items/2718_art.png",
+      "size": 8946,
+      "sha256": "55d73a20e1b30ddca8d6da42c7cd6e7245eaa7b63cc46a7c6fce9154fab57f2b",
+      "git_blob_sha1": "55eb2a8c84c6ea1e7df973e4516db27d5ffe238e"
+    },
+    {
+      "path": "assets/items/2728.png",
+      "source": "https://ro-hans.com/assets/items/2728.png",
+      "size": 580,
+      "sha256": "a1ebb2a5f178904668fdc984ffd2790aba54c03c2aa610a5d3444298ac023d12",
+      "git_blob_sha1": "d4f3748cdc63d2d89e21aba33ec156107b2b612d"
+    },
+    {
+      "path": "assets/items/2728_art.png",
+      "source": "https://ro-hans.com/assets/items/2728_art.png",
+      "size": 5711,
+      "sha256": "01ab816cabff7100136c10618d039db185cc5182990f386e66b7fce3afe0238c",
+      "git_blob_sha1": "e001a13f7d076cd1e81bbac80d64654f439fd68a"
+    },
+    {
+      "path": "assets/items/2729.png",
+      "source": "https://ro-hans.com/assets/items/2729.png",
+      "size": 540,
+      "sha256": "8f6a9dd97aef1cd3ec19e3afeca35e6fb18fc8b95890a361038a76c5987a948d",
+      "git_blob_sha1": "aeaf7eb8ac878644291bcae8ab06ef7c58515a87"
+    },
+    {
+      "path": "assets/items/2729_art.png",
+      "source": "https://ro-hans.com/assets/items/2729_art.png",
+      "size": 4298,
+      "sha256": "61b5b0feb1ac33b5c1a3211a6879d65e2179a6f65ac5534939f8235a2d39db1a",
+      "git_blob_sha1": "700ba67797500943e8818f3dbfc32cfb86adb95c"
+    },
+    {
+      "path": "assets/items/2732.png",
+      "source": "https://ro-hans.com/assets/items/2732.png",
+      "size": 850,
+      "sha256": "12de65f6b7b810ee2e120c7f8b6098f87bf81acc6335632a0b5eb1fab10247c1",
+      "git_blob_sha1": "7fa3505d262b45ad64174e3c137696d68baa8225"
+    },
+    {
+      "path": "assets/items/2732_art.png",
+      "source": "https://ro-hans.com/assets/items/2732_art.png",
+      "size": 6791,
+      "sha256": "ab68ae19c62d6eed11a061acae2e319d24142d53547db1749342524aae046bab",
+      "git_blob_sha1": "6af5046915ff57f97fe699e9e863209fc6dd3d5c"
+    },
+    {
+      "path": "assets/items/2743.png",
+      "source": "https://ro-hans.com/assets/items/2743.png",
+      "size": 820,
+      "sha256": "992deeb2841e92349390e9ac9cdb652a80fef398520c496e2c7e0448ba1a6e97",
+      "git_blob_sha1": "a89912c6ff41c26ba09ce9feb6cf08bf6e6c9bc0"
+    },
+    {
+      "path": "assets/items/2743_art.png",
+      "source": "https://ro-hans.com/assets/items/2743_art.png",
+      "size": 6504,
+      "sha256": "d645b023ef08d46be8a6af390ff7805866365d59e1aafeb7c07598bfb9db63ee",
+      "git_blob_sha1": "ef1761bdc122795ab9689344ad0acf870f2d01e4"
+    },
+    {
+      "path": "assets/items/2747.png",
+      "source": "https://ro-hans.com/assets/items/2747.png",
+      "size": 645,
+      "sha256": "251eb1f8827d1c89069811e7fcde491ec3480295e6c838b0e68fff4e59070c4f",
+      "git_blob_sha1": "0e76409035679ab93c578a7d4bdf9a3ee927b799"
+    },
+    {
+      "path": "assets/items/2747_art.png",
+      "source": "https://ro-hans.com/assets/items/2747_art.png",
+      "size": 5193,
+      "sha256": "36aab316fca5372cb5a6c60ab8b64cfa2230048c52515dea040dc41eeeeae915",
+      "git_blob_sha1": "946edec2cbed68a4785b38a35f5b6bd45bd37a6c"
+    },
+    {
+      "path": "assets/items/2748.png",
+      "source": "https://ro-hans.com/assets/items/2748.png",
+      "size": 759,
+      "sha256": "6c6b74a4e74edfd658d57b0b2cd9df1b39d7c339350d4d7b81e9b598a26a2788",
+      "git_blob_sha1": "5faf841f2c7d7c62f445b584acdd05bd5f533c8d"
+    },
+    {
+      "path": "assets/items/2748_art.png",
+      "source": "https://ro-hans.com/assets/items/2748_art.png",
+      "size": 5551,
+      "sha256": "86bf5f427ee42de891268c478a38f6e25c53e886c3d945d236b23a1fabd49ab8",
+      "git_blob_sha1": "937131241f5598e5789d65f859409319387f377d"
+    },
+    {
+      "path": "assets/items/2749.png",
+      "source": "https://ro-hans.com/assets/items/2749.png",
+      "size": 603,
+      "sha256": "81ff2ca1fb40ef8967d8cc8a0e18d9dfd1a2b4ae31cea4cd81bf726643bff476",
+      "git_blob_sha1": "5bc2316178932c79a47a8e1877479ff7f299cfee"
+    },
+    {
+      "path": "assets/items/2749_art.png",
+      "source": "https://ro-hans.com/assets/items/2749_art.png",
+      "size": 6080,
+      "sha256": "3a931abfb08832878de27ad03925d9075599f833980d94ba9cb1a7e1b71abd56",
+      "git_blob_sha1": "f27542a18a5fa11a5b155446987408ebc45571a5"
+    },
+    {
+      "path": "assets/items/2762.png",
+      "source": "https://ro-hans.com/assets/items/2762.png",
+      "size": 714,
+      "sha256": "3a7729b8fbf1c9cb1325989dfeb73c642d73c478d9d320a66efa388a34d461e6",
+      "git_blob_sha1": "fb7eae9d8b952375a316e6dd5529ce21dd0d9664"
+    },
+    {
+      "path": "assets/items/2762_art.png",
+      "source": "https://ro-hans.com/assets/items/2762_art.png",
+      "size": 5056,
+      "sha256": "0a3d04f5a5196c1bada756be62a2addce883e400b8919ba0a8f48d4b41dbfa28",
+      "git_blob_sha1": "fb09c16040171967fdc47a40693eec15f57fbf48"
+    },
+    {
+      "path": "assets/items/2779.png",
+      "source": "https://ro-hans.com/assets/items/2779.png",
+      "size": 513,
+      "sha256": "82a0af3d56f92ef43821c0208b27d0b798be54f37da604d5c09a2060d9ea696b",
+      "git_blob_sha1": "9be511228b6e1cc85189a43eb9dec41cee4de627"
+    },
+    {
+      "path": "assets/items/2779_art.png",
+      "source": "https://ro-hans.com/assets/items/2779_art.png",
+      "size": 5462,
+      "sha256": "bb9319b3de2a340910a4802325da518ad20bcef85934f367453697a6b84991ed",
+      "git_blob_sha1": "b7656d410ccfb4558e77099c8639e5de25d16d94"
+    },
+    {
+      "path": "assets/items/2780.png",
+      "source": "https://ro-hans.com/assets/items/2780.png",
+      "size": 795,
+      "sha256": "12e3d15d31a9b33dcb36f3feba3a6cd1231c2344dff7e881613e123d1e137e9b",
+      "git_blob_sha1": "d07be0cbbd0202346b8a6fff73f20a1cd951c221"
+    },
+    {
+      "path": "assets/items/2780_art.png",
+      "source": "https://ro-hans.com/assets/items/2780_art.png",
+      "size": 6562,
+      "sha256": "28e205d437e44c1bfc5adc37eae9c48a589350a0e2f0e3d5514ac562ac92ce0d",
+      "git_blob_sha1": "6a381acb2fc9ab486fea64856ff7a6418d0de063"
+    },
+    {
+      "path": "assets/items/2788.png",
+      "source": "https://ro-hans.com/assets/items/2788.png",
+      "size": 772,
+      "sha256": "202680163da864e559500b5cc1e734bcb9af3815da659fb0c0426b72c7d11fae",
+      "git_blob_sha1": "cc5d6c3f80643b6c441fe3ce15c51a9b65e821e0"
+    },
+    {
+      "path": "assets/items/2788_art.png",
+      "source": "https://ro-hans.com/assets/items/2788_art.png",
+      "size": 5470,
+      "sha256": "b77acb4c521847d58133a2fefc2546f477ae0e701f477a44cff28d2434a45ad5",
+      "git_blob_sha1": "41db6a2d19b0723b88981dd70d001a7da6378948"
+    },
+    {
+      "path": "assets/items/2790.png",
+      "source": "https://ro-hans.com/assets/items/2790.png",
+      "size": 830,
+      "sha256": "8844a679eba5771dccbb70f653732acf8b052064199259f3d1ab1e5e964e2865",
+      "git_blob_sha1": "ec4ec22f56c43155c79da5b4bf7e7252aa34db3a"
+    },
+    {
+      "path": "assets/items/2790_art.png",
+      "source": "https://ro-hans.com/assets/items/2790_art.png",
+      "size": 8376,
+      "sha256": "08d5d465e89f683597807171d97b7fecf2db0cbdd193ce694cc5a2c05a2d9830",
+      "git_blob_sha1": "f817b65f3bcd40fe05b49e28e9da3a8f80afe515"
+    },
+    {
+      "path": "assets/items/2802.png",
+      "source": "https://ro-hans.com/assets/items/2802.png",
+      "size": 988,
+      "sha256": "9c6386e1804f7a06e2ef1db133b6644bd9916daae6c6bf3f166f1131e5ba460a",
+      "git_blob_sha1": "64fed95e3818d33a4442bda177e8f20fbeea1406"
+    },
+    {
+      "path": "assets/items/28023.png",
+      "source": "https://ro-hans.com/assets/items/28023.png",
+      "size": 841,
+      "sha256": "1e093b7a4bb108e2a871f1c33ee16e4f5c4f774f478f64150e9794b7a500e367",
+      "git_blob_sha1": "26915b64b92d16b1804860bc2df5f4a7783969fd"
+    },
+    {
+      "path": "assets/items/28023_art.png",
+      "source": "https://ro-hans.com/assets/items/28023_art.png",
+      "size": 9767,
+      "sha256": "6367529e54ac95d5cd7a1f14054e5def1e395b82e78bd4d85777360315589616",
+      "git_blob_sha1": "7e604951b9bd1c6eb512a4f475290770336216c8"
+    },
+    {
+      "path": "assets/items/2802_art.png",
+      "source": "https://ro-hans.com/assets/items/2802_art.png",
+      "size": 5981,
+      "sha256": "861755312619d500fbcf3af98f5259ac58158c2605e63ae6191a0e1e3bf39d9b",
+      "git_blob_sha1": "9918fbb2457ea47d6d08b2061fe58c188a848330"
+    },
+    {
+      "path": "assets/items/28223.png",
+      "source": "https://ro-hans.com/assets/items/28223.png",
+      "size": 460,
+      "sha256": "dd413d5707573f869314fcb1375124a87527b9725a40a3470d21cb701f731ebe",
+      "git_blob_sha1": "42b210c067fcb068e2ba6b4950043041831f3416"
+    },
+    {
+      "path": "assets/items/28223_art.png",
+      "source": "https://ro-hans.com/assets/items/28223_art.png",
+      "size": 7235,
+      "sha256": "0cc08a9f31d2176b0b48142314a43a149c8c9a884d77cf55a9dba72a70a847b9",
+      "git_blob_sha1": "2cf9db77264d4f5ca1f08b83730da08484069cad"
+    },
+    {
+      "path": "assets/items/28224.png",
+      "source": "https://ro-hans.com/assets/items/28224.png",
+      "size": 602,
+      "sha256": "876f73f7baa9d32b8a9152759d509bbe1759e628fc8bb5f8a6c5675dc977eda3",
+      "git_blob_sha1": "7c73728d99f318d1d4078702926b1a948ca776cf"
+    },
+    {
+      "path": "assets/items/28224_art.png",
+      "source": "https://ro-hans.com/assets/items/28224_art.png",
+      "size": 6206,
+      "sha256": "a503d577a6f011b1bfc677f3773e67b22174617c9e42fc907218c1456451b310",
+      "git_blob_sha1": "e71c88df203db320f476a59cfb789b5bec8d9aaa"
+    },
+    {
+      "path": "assets/items/2858.png",
+      "source": "https://ro-hans.com/assets/items/2858.png",
+      "size": 611,
+      "sha256": "2063adc5d7fad387b150137506072e75de05b8c507112ecc41286d5a5783700c",
+      "git_blob_sha1": "8e64f9faf079629f565d924ae0dfb408b56ab2be"
+    },
+    {
+      "path": "assets/items/2858_art.png",
+      "source": "https://ro-hans.com/assets/items/2858_art.png",
+      "size": 4882,
+      "sha256": "e223ca9f2410f97f3eadb2ddecf51d049c0fb74baa8593fa763e7662bd1c35ec",
+      "git_blob_sha1": "8f5abf310d07029f1bd4c816c7ba08abe9bf6256"
+    },
+    {
+      "path": "assets/items/2861.png",
+      "source": "https://ro-hans.com/assets/items/2861.png",
+      "size": 741,
+      "sha256": "b83a10bff6b95bf19d20a67e201f21e7eb433e4a066a0e362715fc76907429bf",
+      "git_blob_sha1": "64c65f538078bf9f2f6a432807f756bb50a3d7e2"
+    },
+    {
+      "path": "assets/items/2861_art.png",
+      "source": "https://ro-hans.com/assets/items/2861_art.png",
+      "size": 8851,
+      "sha256": "707b694207157ac6001cabe52ac90bf07dfa102d71e17b5e38a699c1ebbdcb86",
+      "git_blob_sha1": "ed430e119fae7caa0957c0fbb543f7b93186f1fb"
+    },
+    {
+      "path": "assets/items/2883.png",
+      "source": "https://ro-hans.com/assets/items/2883.png",
+      "size": 910,
+      "sha256": "62124cd3f72cdbdbad528719df2a571ef98a773cb46f2e747fbfbeefe0aa1d6c",
+      "git_blob_sha1": "d87f4d8c40f29340c93260d1909407f7809c18b1"
+    },
+    {
+      "path": "assets/items/2883_art.png",
+      "source": "https://ro-hans.com/assets/items/2883_art.png",
+      "size": 9593,
+      "sha256": "22a3f235cedce40d9d572264e344c7f44dc81b96f2301de1a80484500f7340d3",
+      "git_blob_sha1": "6ffae6585b85cf0e9791539870e9cffcfd74379c"
+    },
+    {
+      "path": "assets/items/2887.png",
+      "source": "https://ro-hans.com/assets/items/2887.png",
+      "size": 999,
+      "sha256": "5c2418c21dda90c7b3f39f56e4fcff99cd1f12053386616506bcd6f265974ff7",
+      "git_blob_sha1": "a7669716d522fb6158c715e688f888659110af84"
+    },
+    {
+      "path": "assets/items/2887_art.png",
+      "source": "https://ro-hans.com/assets/items/2887_art.png",
+      "size": 8227,
+      "sha256": "1fa5d697e670a74c4313144a9e3e0f8d4fd50499486a05154bbedc4faed0a7d4",
+      "git_blob_sha1": "cd68f64396171c0f285e4f563fc15de36ee825c3"
+    },
+    {
+      "path": "assets/items/28907_v2.png",
+      "source": "https://ro-hans.com/assets/items/28907_v2.png",
+      "size": 1371,
+      "sha256": "214884da955b9fc81c79d85a293c6acf34000667a6203a3e2e4191cc1286f251",
+      "git_blob_sha1": "91651477b4dd891d353bc52d68721a0a2f4874ea"
+    },
+    {
+      "path": "assets/items/28907_v2_art.png",
+      "source": "https://ro-hans.com/assets/items/28907_v2_art.png",
+      "size": 15040,
+      "sha256": "24b4959c3357dc5f0fc8726caa1ddf21b970d0a594d7ec9b1c4f3d858c56705f",
+      "git_blob_sha1": "e9e999b7af60205d6b6b68989fb67b75367da7ec"
+    },
+    {
+      "path": "assets/items/2891.png",
+      "source": "https://ro-hans.com/assets/items/2891.png",
+      "size": 709,
+      "sha256": "7613b1114565a7b0d2a942543115c610e07623553657f61c11c16128db067dfe",
+      "git_blob_sha1": "6e5b52780aecc68f0eca7c87aca6166ed128507b"
+    },
+    {
+      "path": "assets/items/2891_art.png",
+      "source": "https://ro-hans.com/assets/items/2891_art.png",
+      "size": 8419,
+      "sha256": "e7a63f10898ddac55b73430c604ed7cc132519f5c7f7e0facb618bd3f7663853",
+      "git_blob_sha1": "3fee27bdf1511c41952489d0effffba153c0e609"
+    },
+    {
+      "path": "assets/items/2894.png",
+      "source": "https://ro-hans.com/assets/items/2894.png",
+      "size": 796,
+      "sha256": "3562f65bd8892a5d699e11439fbe696c7a5ba26fd73ddf117968074ecd95dee8",
+      "git_blob_sha1": "39d8e5d1a189d84c9f4dedabf8c6d56ac597e58e"
+    },
+    {
+      "path": "assets/items/2894_art.png",
+      "source": "https://ro-hans.com/assets/items/2894_art.png",
+      "size": 8873,
+      "sha256": "b17c7e9ab105b051d51f4ca8e94e1660a849c3307916cb09554b8cd1eda2c86f",
+      "git_blob_sha1": "7785bbae7480713bd75b278c872452f79c62ca09"
+    },
+    {
+      "path": "assets/items/2907.png",
+      "source": "https://ro-hans.com/assets/items/2907.png",
+      "size": 880,
+      "sha256": "1e8bf57c5fff241c2380753c39315f69c58ec53339f013b8561fb44befd97aac",
+      "git_blob_sha1": "0936d4586008cbfbc2f25b63c0c96e6a170f17d0"
+    },
+    {
+      "path": "assets/items/2907_art.png",
+      "source": "https://ro-hans.com/assets/items/2907_art.png",
+      "size": 12449,
+      "sha256": "149df9be3c66cdfa6e1da3758b3699c5678041bb1105a9115b79c6f84792a53a",
+      "git_blob_sha1": "5f99e4fa3c00bcf765d5e0f12232d9f7e6b4e76b"
+    },
+    {
+      "path": "assets/items/2910.png",
+      "source": "https://ro-hans.com/assets/items/2910.png",
+      "size": 976,
+      "sha256": "304e8eee7bb1e1908f85a4dda31e221ccf0da07333072a97979a865c31f30279",
+      "git_blob_sha1": "af4d48f0d51b807cd3c19c4bd23a091a8cd5ba78"
+    },
+    {
+      "path": "assets/items/2910_art.png",
+      "source": "https://ro-hans.com/assets/items/2910_art.png",
+      "size": 14147,
+      "sha256": "49db953585aca18cb09e0e9dbc4359ced4f1eeae3d99e49d64f08cb60a1ab3f7",
+      "git_blob_sha1": "d54d55d97eaacdd10fed2a8454f826ecb4ce6f74"
+    },
+    {
+      "path": "assets/items/2911.png",
+      "source": "https://ro-hans.com/assets/items/2911.png",
+      "size": 867,
+      "sha256": "332a741c94fd54ce6d6e423d25b74f8d348cbfbfd6c31726f11c80bbb02b483a",
+      "git_blob_sha1": "e1d180151c6b6a0010ced896a1c33822f5d852c2"
+    },
+    {
+      "path": "assets/items/2911_art.png",
+      "source": "https://ro-hans.com/assets/items/2911_art.png",
+      "size": 13189,
+      "sha256": "c17d35a870f6ffe4abac548c1086389727aa56ced97a1382958a9e81244f1035",
+      "git_blob_sha1": "f00e3f62581c56b324e00861177b78d82214f440"
+    },
+    {
+      "path": "assets/items/2957.png",
+      "source": "https://ro-hans.com/assets/items/2957.png",
+      "size": 692,
+      "sha256": "abfe00f83201068d0f8005cb512db48a68186ecb319214d5836264531a3d6558",
+      "git_blob_sha1": "fae269a7bd469e1f3eb0f2de0aff9c65d089f671"
+    },
+    {
+      "path": "assets/items/2957_art.png",
+      "source": "https://ro-hans.com/assets/items/2957_art.png",
+      "size": 7379,
+      "sha256": "c057f952c68518016a911112f7f8d7c6b4a68a98aaa072a2efc5e9aa075e3912",
+      "git_blob_sha1": "2db6e17b5766d39d54f5331ff352745f76f67792"
+    },
+    {
+      "path": "assets/items/32027.png",
+      "source": "https://ro-hans.com/assets/items/32027.png",
+      "size": 412,
+      "sha256": "ee44efee7c0fbd25736fe8186194be38bc455364a8a59cc9867bccb242045e7c",
+      "git_blob_sha1": "5786e2c57dcc958f3ee7062eb57ca616b67627f4"
+    },
+    {
+      "path": "assets/items/32027_art.png",
+      "source": "https://ro-hans.com/assets/items/32027_art.png",
+      "size": 10064,
+      "sha256": "63eea6a8fbe0c0e817017284d236c06216201bd98120fa31368035f32ace6777",
+      "git_blob_sha1": "1d463cf9209794510ade096128a69a725a3525d9"
+    },
+    {
+      "path": "assets/items/32221.png",
+      "source": "https://ro-hans.com/assets/items/32221.png",
+      "size": 820,
+      "sha256": "544fa34f4e6cd1a29341e45ba43eee20cbde279b5b50adcd6f8ff84ff5830ee0",
+      "git_blob_sha1": "91031b62a624503a396ca110dc2fa3652ad728ea"
+    },
+    {
+      "path": "assets/items/32221_art.png",
+      "source": "https://ro-hans.com/assets/items/32221_art.png",
+      "size": 7378,
+      "sha256": "f82a9d12dd639bfc88249ac98752bd60ac6cecbe8f912a31317ad65283ae7f70",
+      "git_blob_sha1": "d007790bed0ef157955a4abe31d5fe431becedda"
+    },
+    {
+      "path": "assets/items/5002.png",
+      "source": "https://ro-hans.com/assets/items/5002.png",
+      "size": 819,
+      "sha256": "a1297ac09cc9baaac1fb5e3ec4292ccb52f20debfd346e133cde4a2394088f01",
+      "git_blob_sha1": "bcda13356889c86fe5449f35af50fd8bfe63f560"
+    },
+    {
+      "path": "assets/items/5002_art.png",
+      "source": "https://ro-hans.com/assets/items/5002_art.png",
+      "size": 7923,
+      "sha256": "49999fc71d8f97523d63cc9d9216d0dfc3fa3ebc1767fe486714b126443a9c7f",
+      "git_blob_sha1": "3e63d89bfb7a9626c5b8fb7e583ae7c4bd7add99"
+    },
+    {
+      "path": "assets/items/5003.png",
+      "source": "https://ro-hans.com/assets/items/5003.png",
+      "size": 698,
+      "sha256": "abf33527b80538ec9c423879e343526e0511bb05e3d394c83c34d838c3bae605",
+      "git_blob_sha1": "bf1ecabc5a9e71f9fa510b55fea1a35e8d1ef548"
+    },
+    {
+      "path": "assets/items/5003_art.png",
+      "source": "https://ro-hans.com/assets/items/5003_art.png",
+      "size": 7391,
+      "sha256": "103808473c538be916c55c367b3922c3494357b1c7d457b333ef94e52177bf94",
+      "git_blob_sha1": "c1ffc071bddc1ab3846533abd05c59967765a108"
+    },
+    {
+      "path": "assets/items/5022.png",
+      "source": "https://ro-hans.com/assets/items/5022.png",
+      "size": 820,
+      "sha256": "a163dc967a6bb288fc82f864ac69d85ad036e59eff3cce4776225a26ff88ff8a",
+      "git_blob_sha1": "4175a7220f1586f3bc0a88a3156c264ba7c122bc"
+    },
+    {
+      "path": "assets/items/5022_art.png",
+      "source": "https://ro-hans.com/assets/items/5022_art.png",
+      "size": 10863,
+      "sha256": "edecdcdce54a64edf27170cf1842cc062cfe3ed3bcd251ad7b255b598f8f556f",
+      "git_blob_sha1": "9bc818ef89443a42867710477fad1370a4437ffe"
+    },
+    {
+      "path": "assets/items/5024.png",
+      "source": "https://ro-hans.com/assets/items/5024.png",
+      "size": 1087,
+      "sha256": "74dbfd08277cf47fc3ebece3b91445f2461491d6531f3c20b9b8c3fb5a55b269",
+      "git_blob_sha1": "0f9d5426ad99430d8186c28d6a02228e16f1c606"
+    },
+    {
+      "path": "assets/items/5024_art.png",
+      "source": "https://ro-hans.com/assets/items/5024_art.png",
+      "size": 7557,
+      "sha256": "6da5acf8edab55ff2093d4729930055704e5bfb7835cda55c0f24e9ac4e9911e",
+      "git_blob_sha1": "53a6841988a2c7d81618962eeb04bec7d4cdbb7b"
+    },
+    {
+      "path": "assets/items/5025.png",
+      "source": "https://ro-hans.com/assets/items/5025.png",
+      "size": 819,
+      "sha256": "2d1ff55fd65d4d6387016d7dcf16e212259849025376ec07dd90383ef8c3c113",
+      "git_blob_sha1": "288f708d3e05e7d6ce4b1b48bbbf906805f6d0dc"
+    },
+    {
+      "path": "assets/items/5025_art.png",
+      "source": "https://ro-hans.com/assets/items/5025_art.png",
+      "size": 8356,
+      "sha256": "be1865799f7939209701d61595eae5368d60ce214398f1931870205ba3505996",
+      "git_blob_sha1": "702fb556b0529127c90f3a79925efd47257052b0"
+    },
+    {
+      "path": "assets/items/5028.png",
+      "source": "https://ro-hans.com/assets/items/5028.png",
+      "size": 436,
+      "sha256": "a21191414943dc5cddc66b2769bc036e912e91a5af16b54b711562cb616a65b6",
+      "git_blob_sha1": "8d7e1de8545a1bd99d417be665022a469084fac4"
+    },
+    {
+      "path": "assets/items/5028_art.png",
+      "source": "https://ro-hans.com/assets/items/5028_art.png",
+      "size": 3491,
+      "sha256": "bfd1bef40b3419ee5671448d2fc2aef8374712c87f541a02efe209576b36c7ec",
+      "git_blob_sha1": "c8220afb6b3da77f9dd7cd152556c05acdac2ac0"
+    },
+    {
+      "path": "assets/items/5030.png",
+      "source": "https://ro-hans.com/assets/items/5030.png",
+      "size": 670,
+      "sha256": "9fc2355cd8d7966851f848e9878a2a76ad4aafd00de8e0165c93e5f9caf30e9c",
+      "git_blob_sha1": "8c92d05e278fd02be6cc836219dd8f97df36178c"
+    },
+    {
+      "path": "assets/items/5030_art.png",
+      "source": "https://ro-hans.com/assets/items/5030_art.png",
+      "size": 5829,
+      "sha256": "337920d3bf80da2ce45ad548b55492831d2d3a25cbfbe8fb73e7f4b4025f1ce2",
+      "git_blob_sha1": "1f1b4b9eb38d01e83ae61891420b3752d604dc7d"
+    },
+    {
+      "path": "assets/items/5031.png",
+      "source": "https://ro-hans.com/assets/items/5031.png",
+      "size": 680,
+      "sha256": "dc716ff947305ebc1f33c8e4f56ec756778fec33b0677c3c8b12002a9def365a",
+      "git_blob_sha1": "ee831db47756acf880e2c3bd7d86dc59a6ce29a7"
+    },
+    {
+      "path": "assets/items/5031_art.png",
+      "source": "https://ro-hans.com/assets/items/5031_art.png",
+      "size": 5089,
+      "sha256": "425d54b3670f8daa1099e7be99519e673a23920862e7a7e40dd5543441416dd4",
+      "git_blob_sha1": "5121de2377dfab581ef7c8678573a27e943c32db"
+    },
+    {
+      "path": "assets/items/5034.png",
+      "source": "https://ro-hans.com/assets/items/5034.png",
+      "size": 652,
+      "sha256": "03c5a3218f1c624a4385585f231560cdd52d7e79fd1cbc1ade70eb9cd532b7f4",
+      "git_blob_sha1": "84cc69a84648aba0eff9eaeca548b44e4f573081"
+    },
+    {
+      "path": "assets/items/5034_art.png",
+      "source": "https://ro-hans.com/assets/items/5034_art.png",
+      "size": 3479,
+      "sha256": "3260ac8079c09583d20bd05db0a19c980563d32a8e26e4a706fe57eaeb2071d6",
+      "git_blob_sha1": "0e414f4541216c0386eda043ab1ac9421fd70031"
+    },
+    {
+      "path": "assets/items/5042.png",
+      "source": "https://ro-hans.com/assets/items/5042.png",
+      "size": 501,
+      "sha256": "9eef0e6ec1ae06c0588898c5f43854f3f277a78fffe4446c68163da344736630",
+      "git_blob_sha1": "551f373a88e519d3e7ed4b0f34e5bfd9ee6785de"
+    },
+    {
+      "path": "assets/items/5042_art.png",
+      "source": "https://ro-hans.com/assets/items/5042_art.png",
+      "size": 5218,
+      "sha256": "bfb7bd9608a0b6ef1d75ebe936f0c0d94c955fb3504e8b1f95fa409d994f570a",
+      "git_blob_sha1": "22e9f9145a8aa3894739a14fffe46741c129fff5"
+    },
+    {
+      "path": "assets/items/5043.png",
+      "source": "https://ro-hans.com/assets/items/5043.png",
+      "size": 408,
+      "sha256": "838642e3b8f5b8b9282ff252a26a694b0c936cb6e916c7d2d4ed7505f96e6e5f",
+      "git_blob_sha1": "757a3544d1bc025394e88be33ca324633bcb9796"
+    },
+    {
+      "path": "assets/items/5043_art.png",
+      "source": "https://ro-hans.com/assets/items/5043_art.png",
+      "size": 3247,
+      "sha256": "2e8b6c834ee7acc2f027c858c944708a81b627ed43f6101ae4bacb7255a5c1a5",
+      "git_blob_sha1": "54567cf4a01577c6e11a0480548d89915eb4a087"
+    },
+    {
+      "path": "assets/items/5045.png",
+      "source": "https://ro-hans.com/assets/items/5045.png",
+      "size": 593,
+      "sha256": "6d110439acf554f384f8c5d40c57223ff2e3722b23d0ed757c5bcc2c1b251bec",
+      "git_blob_sha1": "6850183f1ac99d9e264278bab2ccca77b61309cf"
+    },
+    {
+      "path": "assets/items/5045_art.png",
+      "source": "https://ro-hans.com/assets/items/5045_art.png",
+      "size": 3548,
+      "sha256": "71241e64aa2663f5824e2409b03e63bc80984b3a74cfe485052ff2f429b1cbef",
+      "git_blob_sha1": "29e6a83243ea252ec3eb1d02720dddc8eafd62ff"
+    },
+    {
+      "path": "assets/items/5047.png",
+      "source": "https://ro-hans.com/assets/items/5047.png",
+      "size": 541,
+      "sha256": "934ba1ab64b3f4041d789a47b8688d11feb5b47bdbcbf4d33e2dbaaf56542e5a",
+      "git_blob_sha1": "232dbffb56b9434295b2fae179bb6554494c8dfd"
+    },
+    {
+      "path": "assets/items/5047_art.png",
+      "source": "https://ro-hans.com/assets/items/5047_art.png",
+      "size": 3768,
+      "sha256": "8bf50f46f81b16ce4cb3e3033ee069557376094168f74da8b48faa97b889f82d",
+      "git_blob_sha1": "132acf81370e862ffb1d23a5a397e0a72111cfab"
+    },
+    {
+      "path": "assets/items/5048.png",
+      "source": "https://ro-hans.com/assets/items/5048.png",
+      "size": 348,
+      "sha256": "82b1c5273e273946290bebccfc709196e5c30e550f413e23b715bc8fa01c9cfd",
+      "git_blob_sha1": "b7c593e19bb6859e134cb41c4241b9d9b46eea19"
+    },
+    {
+      "path": "assets/items/5048_art.png",
+      "source": "https://ro-hans.com/assets/items/5048_art.png",
+      "size": 3556,
+      "sha256": "61152507a6602a62c51638c8e2f74f89452b61b64d39cb996f6e6d3f81be03f1",
+      "git_blob_sha1": "ca300b56b682c3c03957a230f0709170a42d59e9"
+    },
+    {
+      "path": "assets/items/5051.png",
+      "source": "https://ro-hans.com/assets/items/5051.png",
+      "size": 512,
+      "sha256": "716f383ca67cb481b1c66008e8d52d2b84c88f9518d7463fa42e2bc9c46629ad",
+      "git_blob_sha1": "68d019e80248d1a50626b4dcdaf1962e55e581e2"
+    },
+    {
+      "path": "assets/items/5051_art.png",
+      "source": "https://ro-hans.com/assets/items/5051_art.png",
+      "size": 512,
+      "sha256": "1e2f1c12dc309d2486741b6066d65e2d5c9911c50609a87adfd30e21d9df465e",
+      "git_blob_sha1": "1c2d29b7049fb95afd17085f0487689b8059329a"
+    },
+    {
+      "path": "assets/items/5053.png",
+      "source": "https://ro-hans.com/assets/items/5053.png",
+      "size": 824,
+      "sha256": "f33ea0da80eedd8d92f76aa9a65298b1671a4da62aabfb13fa141f24857b79ef",
+      "git_blob_sha1": "15d4e57cd3075e349063af7b669b6aae8ce667a5"
+    },
+    {
+      "path": "assets/items/5053_art.png",
+      "source": "https://ro-hans.com/assets/items/5053_art.png",
+      "size": 8370,
+      "sha256": "1eb71330c7caaab2ff95abb4ea74cd54e9c19b90439bc3eefac58f5a832ed170",
+      "git_blob_sha1": "2927dbda9c5a364b7547e4e1776dd003b962ada1"
+    },
+    {
+      "path": "assets/items/5059.png",
+      "source": "https://ro-hans.com/assets/items/5059.png",
+      "size": 748,
+      "sha256": "a84ee5e2bc843da373a455c768470a935c1b3783d0ed2f656cce1179af99ada0",
+      "git_blob_sha1": "8cf27d18b4d2b713481f07d492641c4a583c82e0"
+    },
+    {
+      "path": "assets/items/5059_art.png",
+      "source": "https://ro-hans.com/assets/items/5059_art.png",
+      "size": 6591,
+      "sha256": "1cc4af38ed43ca209d61e3f89d1c627141c964492b217356d663c89f603c7409",
+      "git_blob_sha1": "17e435d54dd56601e6972e61b8547c703e81267e"
+    },
+    {
+      "path": "assets/items/5060.png",
+      "source": "https://ro-hans.com/assets/items/5060.png",
+      "size": 681,
+      "sha256": "7b62f0c5c4c73875bb946c3d32f21d516fb3524a263e5ab42218dd64f3222782",
+      "git_blob_sha1": "d9f083ef35d736f51daa829839fc186f70931bbf"
+    },
+    {
+      "path": "assets/items/5060_art.png",
+      "source": "https://ro-hans.com/assets/items/5060_art.png",
+      "size": 5262,
+      "sha256": "51ef7b5675579588c23f10a7609a9e61a629c9b2c20ecca21aaa294e346a7a97",
+      "git_blob_sha1": "8cee4fecc8384ff62782f81369418a91263d97c2"
+    },
+    {
+      "path": "assets/items/5064_art.png",
+      "source": "https://ro-hans.com/assets/items/5064_art.png",
+      "size": 4852,
+      "sha256": "54860ec3213b219bdfc978be442edce99960804348648b574e0e9596bda6a748",
+      "git_blob_sha1": "e2b2c655d68fba01ab409195dd46fe72da2d1d5f"
+    },
+    {
+      "path": "assets/items/5066.png",
+      "source": "https://ro-hans.com/assets/items/5066.png",
+      "size": 428,
+      "sha256": "e72c343275c5c7d7fe542117c98e1717e01462d0835de05a0972ff89929ec177",
+      "git_blob_sha1": "ef04bfef0e0c9f9021e1889858a744092010eef4"
+    },
+    {
+      "path": "assets/items/5066_art.png",
+      "source": "https://ro-hans.com/assets/items/5066_art.png",
+      "size": 4010,
+      "sha256": "7f7f827d35ffafc403127b7f4e56430e95a864c7fec2e16023bb1772320bd7ed",
+      "git_blob_sha1": "9ccad0c9bf71936b7dd1d0d360d6bdb6dfe02cec"
+    },
+    {
+      "path": "assets/items/5068.png",
+      "source": "https://ro-hans.com/assets/items/5068.png",
+      "size": 528,
+      "sha256": "ef78561562be921a2c622e438d9ca84ee86c5b5aac36ba13ca1387283fc87ea4",
+      "git_blob_sha1": "10ab30a386707ec85496735bfe7bc34a07655a84"
+    },
+    {
+      "path": "assets/items/5068_art.png",
+      "source": "https://ro-hans.com/assets/items/5068_art.png",
+      "size": 5880,
+      "sha256": "688696e7e040ef0a200fc704d0db84216ed69dc299a546125af5967fc7e557cd",
+      "git_blob_sha1": "eab91a63cf3be2c84a608d86ba6889ad79c80468"
+    },
+    {
+      "path": "assets/items/5069.png",
+      "source": "https://ro-hans.com/assets/items/5069.png",
+      "size": 630,
+      "sha256": "24ab52409345ae59d407a303a7c7f9550ce7342bd0a12590c492119b6d36eb2e",
+      "git_blob_sha1": "11e84693d34bb1a5c0c20f9714d04e7ca5418410"
+    },
+    {
+      "path": "assets/items/5069_art.png",
+      "source": "https://ro-hans.com/assets/items/5069_art.png",
+      "size": 6536,
+      "sha256": "eb1f6343ac1a36eb6be8015bd0ae45beaf48d151f5e898d391a6e65e3b607ced",
+      "git_blob_sha1": "227da5a6af5934f4dd0ccae9b72e657d1abd742a"
+    },
+    {
+      "path": "assets/items/5072.png",
+      "source": "https://ro-hans.com/assets/items/5072.png",
+      "size": 358,
+      "sha256": "684822de17512a97b7d29ab7f4daf1418eac98c33e2f3dc76021afe26af4fa30",
+      "git_blob_sha1": "6053530cadb173fc2b1f127eed297f802c3c045c"
+    },
+    {
+      "path": "assets/items/5072_art.png",
+      "source": "https://ro-hans.com/assets/items/5072_art.png",
+      "size": 4623,
+      "sha256": "51f9cdd4029a0579d019f536c7d7f6d820f3d67588d740d3530cd8269838d231",
+      "git_blob_sha1": "464e4fb72193c4746f13a1c65dcce3c712d8c133"
+    },
+    {
+      "path": "assets/items/5074.png",
+      "source": "https://ro-hans.com/assets/items/5074.png",
+      "size": 440,
+      "sha256": "29c2aebbb34df7fd7c49d855da36d1b1abec816a870c67da78a6f843ff9fd20c",
+      "git_blob_sha1": "28fddb0103e7bd531fed937d651d03ed6e6e1021"
+    },
+    {
+      "path": "assets/items/5074_art.png",
+      "source": "https://ro-hans.com/assets/items/5074_art.png",
+      "size": 5807,
+      "sha256": "2f4472c034ab8c7e92d3eec475d0a1fea8247b1ef1f3294c04b88070adb5091c",
+      "git_blob_sha1": "94a76097c6de66f68e4b54314dd3facaa33392a8"
+    },
+    {
+      "path": "assets/items/5084.png",
+      "source": "https://ro-hans.com/assets/items/5084.png",
+      "size": 845,
+      "sha256": "19e56555b60b6a29a6de87f6dd0322b6d29f72f0f0a6b02f62448ee268d2f4f4",
+      "git_blob_sha1": "46b5395732ff626ccddd9962e2fd36778ea8208f"
+    },
+    {
+      "path": "assets/items/5084_art.png",
+      "source": "https://ro-hans.com/assets/items/5084_art.png",
+      "size": 7933,
+      "sha256": "6b8f5ce3f19d3aa9eefff190610d621b87f9575ffe428639ea7d2377c31ce5f7",
+      "git_blob_sha1": "ebab480f6507aa73bfa042003b7e986d0cab19d0"
+    },
+    {
+      "path": "assets/items/5086.png",
+      "source": "https://ro-hans.com/assets/items/5086.png",
+      "size": 558,
+      "sha256": "ccb7f3977ed5ef8af566060b328597714a1d95a3d57e6f0a8bf974a6f5a192c4",
+      "git_blob_sha1": "f1b0527b012327ebab471f0d8e0fabdad2fcd60f"
+    },
+    {
+      "path": "assets/items/5086_art.png",
+      "source": "https://ro-hans.com/assets/items/5086_art.png",
+      "size": 6030,
+      "sha256": "c082860dacc8947e69dada9543adf5c9a58557fb7e1533d95bf3bbe5f1c80a74",
+      "git_blob_sha1": "93bd36d91545d17652338971f7285ba9e38b1889"
+    },
+    {
+      "path": "assets/items/5087_art.png",
+      "source": "https://ro-hans.com/assets/items/5087_art.png",
+      "size": 8438,
+      "sha256": "52f5f8c7bc983762b13054c01285e9e13bd5a9b36fe60665020c87055e0a9f40",
+      "git_blob_sha1": "480ad545eda6a4a216e98907cca5048c63f443a3"
+    },
+    {
+      "path": "assets/items/5091.png",
+      "source": "https://ro-hans.com/assets/items/5091.png",
+      "size": 619,
+      "sha256": "d45281fd10403d14ce0ce77db77446504849becc7324590748dc91774752e4a0",
+      "git_blob_sha1": "92826398f1177bf1d8ad1aa37f75d17fbf6cbd10"
+    },
+    {
+      "path": "assets/items/5091_art.png",
+      "source": "https://ro-hans.com/assets/items/5091_art.png",
+      "size": 6460,
+      "sha256": "e2de616b924ba4be72ccd4764ff821167ffc6d223e6b4ff6c3de45ef6868fc55",
+      "git_blob_sha1": "000467d2a6beab73adb892fd96432fdf9d02d03d"
+    },
+    {
+      "path": "assets/items/5093.png",
+      "source": "https://ro-hans.com/assets/items/5093.png",
+      "size": 523,
+      "sha256": "5d3ca3387a533e5f98fa8bdbb4ebfc58952b36a7dc0e813d683778be0ab3f997",
+      "git_blob_sha1": "a2824f69548ec27cb6c3e31f75a81662f56b5198"
+    },
+    {
+      "path": "assets/items/5093_art.png",
+      "source": "https://ro-hans.com/assets/items/5093_art.png",
+      "size": 6148,
+      "sha256": "d0922708ede5b8e6ed1c95e755fa702b32815c29682a7e97fc265c1f0a3a9f41",
+      "git_blob_sha1": "c350c6b31832c814a6d660fa52fd121e93dafaa9"
+    },
+    {
+      "path": "assets/items/5096.png",
+      "source": "https://ro-hans.com/assets/items/5096.png",
+      "size": 452,
+      "sha256": "4a0ab916f251b1337d140341928e6e4c53cb5b348fb4f42425ac6e4abb285ef7",
+      "git_blob_sha1": "6de89a544d5a534089662ffe5aa60aa91fafcaf7"
+    },
+    {
+      "path": "assets/items/5096_art.png",
+      "source": "https://ro-hans.com/assets/items/5096_art.png",
+      "size": 6675,
+      "sha256": "c954e68c571c28d5f687065b6709ed92f8319faf178e17fb02ae15a835095721",
+      "git_blob_sha1": "0428c2de687eae8c38898076dcc42ad2f625667d"
+    },
+    {
+      "path": "assets/items/5098_art.png",
+      "source": "https://ro-hans.com/assets/items/5098_art.png",
+      "size": 10608,
+      "sha256": "2bc6138d60aa837cec3bb811fcc429552ba1e9a57e5730f5cb069a6ac95d3096",
+      "git_blob_sha1": "f60a6efa81df658e883f3fd279491861a5d40d28"
+    },
+    {
+      "path": "assets/items/5103.png",
+      "source": "https://ro-hans.com/assets/items/5103.png",
+      "size": 477,
+      "sha256": "4c0a1ef725cd1838305fa91a3dc0e8ffd69eb730bc92bd78c5d422709ba1637d",
+      "git_blob_sha1": "ef4ceeb0b771956e06bef429aeae2c7bb4061f23"
+    },
+    {
+      "path": "assets/items/5103_art.png",
+      "source": "https://ro-hans.com/assets/items/5103_art.png",
+      "size": 8428,
+      "sha256": "c5cb2ccba55aec687189b49c028978c6b6c8fd6aae63e07fefd9ff5d209a5821",
+      "git_blob_sha1": "de7203d2bd3cb80d991db71733c9454e5637e4a4"
+    },
+    {
+      "path": "assets/items/5104.png",
+      "source": "https://ro-hans.com/assets/items/5104.png",
+      "size": 315,
+      "sha256": "fc7b3268c84921362997631a55e9c7794e810cdde836b7225100c985fd0486a2",
+      "git_blob_sha1": "126f630474a465f59c330300f0c567174416f6a0"
+    },
+    {
+      "path": "assets/items/5104_art.png",
+      "source": "https://ro-hans.com/assets/items/5104_art.png",
+      "size": 7277,
+      "sha256": "9741f9f99adc23665544800828d127a31ce107daf92c9a50c00a9ec3db46402e",
+      "git_blob_sha1": "156d02323c54c54b63dba5f91ef8bc1286b889d1"
+    },
+    {
+      "path": "assets/items/5111.png",
+      "source": "https://ro-hans.com/assets/items/5111.png",
+      "size": 724,
+      "sha256": "3b89405c6a68a8e29107829643440a4f7b3082671f2e1dea3b5aff98d59caae7",
+      "git_blob_sha1": "69e823844a0ca299c4bc099fd49994b176bcbd5b"
+    },
+    {
+      "path": "assets/items/5111_art.png",
+      "source": "https://ro-hans.com/assets/items/5111_art.png",
+      "size": 4567,
+      "sha256": "4e5136a9ef1dbb18d0fc7556129954d5249dd65e34c2e867cdf1d2be13b41c14",
+      "git_blob_sha1": "bef82eec33ae4f143117c0f486397db979d42b57"
+    },
+    {
+      "path": "assets/items/5113_art.png",
+      "source": "https://ro-hans.com/assets/items/5113_art.png",
+      "size": 2280,
+      "sha256": "0194379a2809d92f09687ac4ee742688cc87166b2bed1b7cc500d2b707a7a44c",
+      "git_blob_sha1": "1773f23c66553a2c1013af0d9df96623d3f4365f"
+    },
+    {
+      "path": "assets/items/5115.png",
+      "source": "https://ro-hans.com/assets/items/5115.png",
+      "size": 540,
+      "sha256": "8535da3bf493602d87e4c2bcb2e6ded35fd8b496ebadaed277b76ac6a621bf7a",
+      "git_blob_sha1": "dd0f40c27b13c156bcd8fba00b442359ab7f98d7"
+    },
+    {
+      "path": "assets/items/5115_art.png",
+      "source": "https://ro-hans.com/assets/items/5115_art.png",
+      "size": 4648,
+      "sha256": "89689391ca4faef16e488372ec9eaccb399d0b3a55e302742f346d2f1fcecdda",
+      "git_blob_sha1": "fc80d82ceb49ce9562c2126c1fb61d679d92155d"
+    },
+    {
+      "path": "assets/items/5121.png",
+      "source": "https://ro-hans.com/assets/items/5121.png",
+      "size": 697,
+      "sha256": "10d19476ec7b5f8a3dd6569db8363b8f21d5127d999a762b0c1377a7253b73a6",
+      "git_blob_sha1": "c3c348ba348a92bdc403dde99fbbd8c0847d5b49"
+    },
+    {
+      "path": "assets/items/5121_art.png",
+      "source": "https://ro-hans.com/assets/items/5121_art.png",
+      "size": 6280,
+      "sha256": "ef179a70e9f11777cfcd5727ba614611036a1bec086fb3b83d6cc54d27244f33",
+      "git_blob_sha1": "a9783b681e356be739500e5f5a2f5b8833046f99"
+    },
+    {
+      "path": "assets/items/5122.png",
+      "source": "https://ro-hans.com/assets/items/5122.png",
+      "size": 655,
+      "sha256": "65f22c126c4eaf8f5b078fe56aa26428127cea6908399a77c44f197ad7ae8c85",
+      "git_blob_sha1": "289f3faab6c966ef40f29533e4c371ce893c7bb5"
+    },
+    {
+      "path": "assets/items/5122_art.png",
+      "source": "https://ro-hans.com/assets/items/5122_art.png",
+      "size": 4018,
+      "sha256": "0784c150d43497aaebbb10883f1383544026e0b846ca922e4564175051162837",
+      "git_blob_sha1": "d9a61c54ca297bebd5258b895cd248bbdb5bb873"
+    },
+    {
+      "path": "assets/items/5124.png",
+      "source": "https://ro-hans.com/assets/items/5124.png",
+      "size": 596,
+      "sha256": "a88fa0055a9dd5f5c37b114212a60333851d2f081a064855dee06b588fe92660",
+      "git_blob_sha1": "143e7c3346bc1826ccb98f5541b9d7f85b6f3459"
+    },
+    {
+      "path": "assets/items/5124_art.png",
+      "source": "https://ro-hans.com/assets/items/5124_art.png",
+      "size": 5017,
+      "sha256": "7441c0d9501ec3526f2cec6bc7c8b2bfece16410dd409cbbafdde4c040e57f19",
+      "git_blob_sha1": "514605b1c5b08218d280d7e5409d7b21f97a6655"
+    },
+    {
+      "path": "assets/items/5125.png",
+      "source": "https://ro-hans.com/assets/items/5125.png",
+      "size": 772,
+      "sha256": "36182b3f7f79d5d51a7d0fd0b2b71a92ee80d5a4a48b597a57f4772e05a26962",
+      "git_blob_sha1": "d118dd138a7723f5b4c8dc30e62182364c5d47e5"
+    },
+    {
+      "path": "assets/items/5125_art.png",
+      "source": "https://ro-hans.com/assets/items/5125_art.png",
+      "size": 4807,
+      "sha256": "e57e45af9c6f472a903629c960f11b0423dfdb6c05e982ac51404ebd569796c6",
+      "git_blob_sha1": "eed32c43140413b5d57f1ad55d1acd26c4b7dbc9"
+    },
+    {
+      "path": "assets/items/5126_art.png",
+      "source": "https://ro-hans.com/assets/items/5126_art.png",
+      "size": 5532,
+      "sha256": "498be6cde3024befb74dea773c3f3f014b1e9872f7d4ded10ea4feeee13cbafe",
+      "git_blob_sha1": "2586bf6018f030f5ab27122cf5b10d1ff7f69850"
+    },
+    {
+      "path": "assets/items/5127.png",
+      "source": "https://ro-hans.com/assets/items/5127.png",
+      "size": 892,
+      "sha256": "43ec8db63dd931128e23a148f7a5cabba15081c825e3b663c27713a30a630b0f",
+      "git_blob_sha1": "d442182a99db59552d77c1e4d9a6c2f21f92318c"
+    },
+    {
+      "path": "assets/items/5127_art.png",
+      "source": "https://ro-hans.com/assets/items/5127_art.png",
+      "size": 9588,
+      "sha256": "59bb400b4088b4bb17a6e60ab1820cd49b1a8694b5548638abc6705f05078d1b",
+      "git_blob_sha1": "82504602f10373e931cf23c0a30ec41b52f531b7"
+    },
+    {
+      "path": "assets/items/5128.png",
+      "source": "https://ro-hans.com/assets/items/5128.png",
+      "size": 722,
+      "sha256": "4bcfe33a70423b12585d15cc56775ef273ab4500b4fea630003930d697608e3a",
+      "git_blob_sha1": "9ad0e23b730ebe92a0f3d02a8c851c6ef51e96d8"
+    },
+    {
+      "path": "assets/items/5128_art.png",
+      "source": "https://ro-hans.com/assets/items/5128_art.png",
+      "size": 6235,
+      "sha256": "59d06663a095f914e741d17bae1a6a91e71dcd84b3a6a4ed0e67e3693b3ea803",
+      "git_blob_sha1": "5d0a8f4c19ec379d4d27dfc4f44053dab566632f"
+    },
+    {
+      "path": "assets/items/5130.png",
+      "source": "https://ro-hans.com/assets/items/5130.png",
+      "size": 1106,
+      "sha256": "2e2c801c3d67496705735acbb97cd2087ed32db141c71d0dd11a02521cd59195",
+      "git_blob_sha1": "b2776ff268c38964315ff6c4531fab0eab2cd0e0"
+    },
+    {
+      "path": "assets/items/5130_art.png",
+      "source": "https://ro-hans.com/assets/items/5130_art.png",
+      "size": 8793,
+      "sha256": "dd0b91c9af4820ac3993b53199b66db35ba2f4f864d3ba50dcc717b61ccebde7",
+      "git_blob_sha1": "42586b676fa498ffa2b30ceb2d212aeb9a00b64d"
+    },
+    {
+      "path": "assets/items/5136.png",
+      "source": "https://ro-hans.com/assets/items/5136.png",
+      "size": 508,
+      "sha256": "b6b6da84e6e06a2dbc967a5752dc78b0788fdc6b215df319d148755d818569da",
+      "git_blob_sha1": "ae29d2d432f49a5b8eb3b25bfc9a842fc9ebfa9f"
+    },
+    {
+      "path": "assets/items/5136_art.png",
+      "source": "https://ro-hans.com/assets/items/5136_art.png",
+      "size": 6207,
+      "sha256": "bceddd9f89c15cff905d3e97fae5bdc9648fd3f6097ea3c5ba325d4336db4401",
+      "git_blob_sha1": "f99660290b598585259fb8e5b95c66accf65f3ec"
+    },
+    {
+      "path": "assets/items/5138.png",
+      "source": "https://ro-hans.com/assets/items/5138.png",
+      "size": 669,
+      "sha256": "eb9fdadd360345df5d367156c8a59b7225505f6b88bdec26f189cfd576cf4916",
+      "git_blob_sha1": "21119aa250a5df896f59709091561c693c9251c2"
+    },
+    {
+      "path": "assets/items/5138_art.png",
+      "source": "https://ro-hans.com/assets/items/5138_art.png",
+      "size": 6761,
+      "sha256": "12f04874e48cd7fe4ab9b92b8d4fed3008ace4aa7bebac64e5a79d990c9c7dbc",
+      "git_blob_sha1": "9ae49402def173dd1933de5142f66c85bef69f72"
+    },
+    {
+      "path": "assets/items/5141.png",
+      "source": "https://ro-hans.com/assets/items/5141.png",
+      "size": 802,
+      "sha256": "2db1688b0aa2457c9c43a0d368a173f464aca2e8eea4d68820a1250b26d0c389",
+      "git_blob_sha1": "9c69aca3a4045a465302324a8f9f3aae57b932a1"
+    },
+    {
+      "path": "assets/items/5141_art.png",
+      "source": "https://ro-hans.com/assets/items/5141_art.png",
+      "size": 8386,
+      "sha256": "90b4d830daa3c74c232b5b9b205540753257e6d11411169a6272ccefd9cc033e",
+      "git_blob_sha1": "5ed8fc9dc7355ba46b3721669fc19fa446f994d9"
+    },
+    {
+      "path": "assets/items/5142.png",
+      "source": "https://ro-hans.com/assets/items/5142.png",
+      "size": 1026,
+      "sha256": "75aff6975e7ff7f6954734877b76fe048f9199efbc49f232eb10a94b87228e68",
+      "git_blob_sha1": "601ac408df6bb920de9ff33ae55bc3ba3acacb36"
+    },
+    {
+      "path": "assets/items/5142_art.png",
+      "source": "https://ro-hans.com/assets/items/5142_art.png",
+      "size": 10758,
+      "sha256": "6c2152d12e69d5601a519f1c867b4b6df15a01d605c51b47c425ebd740da949a",
+      "git_blob_sha1": "409e2be8c1d0df3c72ac095adf929ac5599a7479"
+    },
+    {
+      "path": "assets/items/5143.png",
+      "source": "https://ro-hans.com/assets/items/5143.png",
+      "size": 998,
+      "sha256": "5a9b552c8bca00594ce41e517feaceefd427fa6a6d7e7274744b6d7e415a78f9",
+      "git_blob_sha1": "b9b166c2a03bf09f79a19f365766154d7592b743"
+    },
+    {
+      "path": "assets/items/5143_art.png",
+      "source": "https://ro-hans.com/assets/items/5143_art.png",
+      "size": 11209,
+      "sha256": "99199cb864f2de2fb717f0dedbb422e4b37eed726c41c669b0fa2e4c67d03e16",
+      "git_blob_sha1": "a28d47e79f576bfba92f36c6afbeb726da523e1b"
+    },
+    {
+      "path": "assets/items/5152.png",
+      "source": "https://ro-hans.com/assets/items/5152.png",
+      "size": 990,
+      "sha256": "e215b1db2c24928a54f44c2843d89d020b1845884f147e6dbb88e04229397fe3",
+      "git_blob_sha1": "8e5bc3bd56582d0259701a3b0b8a8422229e1ae4"
+    },
+    {
+      "path": "assets/items/5152_art.png",
+      "source": "https://ro-hans.com/assets/items/5152_art.png",
+      "size": 7798,
+      "sha256": "4b42619a967b7f634b0b8d2043f37b7fa5913bf240c1bef7accb2e2976eeaea7",
+      "git_blob_sha1": "fafd6191926234bf56572424f829f641d28a6d15"
+    },
+    {
+      "path": "assets/items/5162.png",
+      "source": "https://ro-hans.com/assets/items/5162.png",
+      "size": 675,
+      "sha256": "aa77153a12765e81dd653866dac073344311d259364a8c8b82fb5fede5c2645f",
+      "git_blob_sha1": "53cbbd03aad037c73672a3ac4503b737a865887b"
+    },
+    {
+      "path": "assets/items/5162_art.png",
+      "source": "https://ro-hans.com/assets/items/5162_art.png",
+      "size": 7197,
+      "sha256": "25cdd016f9cb1919bfd7016eef051bc09df6768174d16b994bea482cd86af255",
+      "git_blob_sha1": "93502c572fdceeb78041779a89058d73df2cf472"
+    },
+    {
+      "path": "assets/items/5166.png",
+      "source": "https://ro-hans.com/assets/items/5166.png",
+      "size": 824,
+      "sha256": "f33ea0da80eedd8d92f76aa9a65298b1671a4da62aabfb13fa141f24857b79ef",
+      "git_blob_sha1": "15d4e57cd3075e349063af7b669b6aae8ce667a5"
+    },
+    {
+      "path": "assets/items/5166_art.png",
+      "source": "https://ro-hans.com/assets/items/5166_art.png",
+      "size": 8370,
+      "sha256": "1eb71330c7caaab2ff95abb4ea74cd54e9c19b90439bc3eefac58f5a832ed170",
+      "git_blob_sha1": "2927dbda9c5a364b7547e4e1776dd003b962ada1"
+    },
+    {
+      "path": "assets/items/5169.png",
+      "source": "https://ro-hans.com/assets/items/5169.png",
+      "size": 997,
+      "sha256": "3a8af3fd0d56ca3b766cca5fbcf2d6b825e5b1dc488e6d7ff2ff9c0a0adbd46f",
+      "git_blob_sha1": "53e5084c6279e55aa5820fac8a2a586093297816"
+    },
+    {
+      "path": "assets/items/5169_art.png",
+      "source": "https://ro-hans.com/assets/items/5169_art.png",
+      "size": 12391,
+      "sha256": "f65dfde571a4ec511a0f39003ce2cbf0fbafe2adfd59f6a90270b6f76a4a9bf4",
+      "git_blob_sha1": "102d51e0d5bb27685e0724163c2c09c5f00c1309"
+    },
+    {
+      "path": "assets/items/5170.png",
+      "source": "https://ro-hans.com/assets/items/5170.png",
+      "size": 739,
+      "sha256": "a76050b3401db135e938c0e28f154f78e0d5e070f9a134472f98bafda159b4bb",
+      "git_blob_sha1": "993d7bc932bbab9b238f38ce294739928d018acf"
+    },
+    {
+      "path": "assets/items/5170_art.png",
+      "source": "https://ro-hans.com/assets/items/5170_art.png",
+      "size": 5873,
+      "sha256": "4fc5531e90c6fc6a2e7010cc6678b56da20d7fd2c0e0874fbcc13c7113f3fb92",
+      "git_blob_sha1": "768c59f853ab5ebe0259bb567e8cc3f0d37c3c7d"
+    },
+    {
+      "path": "assets/items/5171.png",
+      "source": "https://ro-hans.com/assets/items/5171.png",
+      "size": 1029,
+      "sha256": "4c3ea7d60a142369249b0e2db3438cc1e339f3f9fcd62136fc2670924597beca",
+      "git_blob_sha1": "8f7f6d9876ed57918259bd56c0deda34e48b02db"
+    },
+    {
+      "path": "assets/items/5171_art.png",
+      "source": "https://ro-hans.com/assets/items/5171_art.png",
+      "size": 8200,
+      "sha256": "c0cfc2657f92e42b5d230d195bca1fa166c40e417378b7125a120ec354763f93",
+      "git_blob_sha1": "83722bb55d7c71e5d59f58589c77d37d3a14eb90"
+    },
+    {
+      "path": "assets/items/5177_art.png",
+      "source": "https://ro-hans.com/assets/items/5177_art.png",
+      "size": 11870,
+      "sha256": "d734603d409097f0e39b6f3dcaf4390fe65f0f82f02151cb45b2731f27795d49",
+      "git_blob_sha1": "c719bc18fb763b0913a622ccde498c16d15db33a"
+    },
+    {
+      "path": "assets/items/5197.png",
+      "source": "https://ro-hans.com/assets/items/5197.png",
+      "size": 331,
+      "sha256": "291581401b6f58a51b6f4590d34dbf91fb0a3c303a4b4dde7cd361f3ef04673b",
+      "git_blob_sha1": "0e5c3ad1c69bc6de187be6e7c12c1f06637a2b03"
+    },
+    {
+      "path": "assets/items/5197_art.png",
+      "source": "https://ro-hans.com/assets/items/5197_art.png",
+      "size": 7184,
+      "sha256": "c82b538227d7aeeb55ec26e7ba3027a740857e003fcf61fee236ecccf017b4df",
+      "git_blob_sha1": "7c07659eaef0f17be0871654f2250fa4bae61132"
+    },
+    {
+      "path": "assets/items/5204.png",
+      "source": "https://ro-hans.com/assets/items/5204.png",
+      "size": 323,
+      "sha256": "33e6b5c5d8893beffb2eff83898254ddc842eb5e7980fe07629b0e3eadfca3b2",
+      "git_blob_sha1": "d4887d967b4e5ed43bd5ccb986846d58dd8840a7"
+    },
+    {
+      "path": "assets/items/5204_art.png",
+      "source": "https://ro-hans.com/assets/items/5204_art.png",
+      "size": 5348,
+      "sha256": "5ec85c9ad17e122d594be3f7ca58f909322dba8c10f1e340fe2ad211beaa58ca",
+      "git_blob_sha1": "df881b62ce3f43e6176a85727333ae807302474b"
+    },
+    {
+      "path": "assets/items/5210.png",
+      "source": "https://ro-hans.com/assets/items/5210.png",
+      "size": 538,
+      "sha256": "946a146b896f4b36235b7805b2cebf35b8da04c149c9643eeea71f36a4a321b9",
+      "git_blob_sha1": "fde7ebdea787fb6ec9ce52632237a83367ac13d5"
+    },
+    {
+      "path": "assets/items/5210_art.png",
+      "source": "https://ro-hans.com/assets/items/5210_art.png",
+      "size": 6998,
+      "sha256": "75fc12e6827bd7182f697663195bc78491daeebe3ec3200c30f670a4cf9afc42",
+      "git_blob_sha1": "92174cd8d31f56ab47647fa1a749894b6b050691"
+    },
+    {
+      "path": "assets/items/5211.png",
+      "source": "https://ro-hans.com/assets/items/5211.png",
+      "size": 1085,
+      "sha256": "740282fd01d873ce333cae3f4943ccc553a1c7a93bdca05aba49a944acea2f3a",
+      "git_blob_sha1": "78aa977b2a535b95ba7e17406dd40f91fedded2f"
+    },
+    {
+      "path": "assets/items/5211_art.png",
+      "source": "https://ro-hans.com/assets/items/5211_art.png",
+      "size": 8620,
+      "sha256": "c463918a04018bde57e4ab17867f8457679fb0c6acf6c69111e92ed2a1ad2dba",
+      "git_blob_sha1": "7a1c1a9f5c25e31f157c9f2b1bf0e2d668e36b3c"
+    },
+    {
+      "path": "assets/items/5212.png",
+      "source": "https://ro-hans.com/assets/items/5212.png",
+      "size": 680,
+      "sha256": "9957d300cc02a9dbf79bece06d64325a6143928b410da18e61864316d53491ef",
+      "git_blob_sha1": "f565bd153b692b220c7c07f0a88d1a901b4144bc"
+    },
+    {
+      "path": "assets/items/5212_art.png",
+      "source": "https://ro-hans.com/assets/items/5212_art.png",
+      "size": 5591,
+      "sha256": "e7b9a76a592dffefadee673ae8fc7fbb2d40e65aea98cab0362de86025d1f235",
+      "git_blob_sha1": "85c309ef70b2263aac4fd0c9467338db8588aebb"
+    },
+    {
+      "path": "assets/items/5214_art.png",
+      "source": "https://ro-hans.com/assets/items/5214_art.png",
+      "size": 7322,
+      "sha256": "238d2888dbf035512995a5c5ba852bcb859d86961a3de341cf5d6563336ce517",
+      "git_blob_sha1": "6db298718dc4bb1a9cccf2a8e998e800d2227381"
+    },
+    {
+      "path": "assets/items/5225.png",
+      "source": "https://ro-hans.com/assets/items/5225.png",
+      "size": 697,
+      "sha256": "e9c063ec22928b813c03fbb46a4c00783f21fbb00ac5d0d48a89e5bda11c2eea",
+      "git_blob_sha1": "d65e3de37d4e111edff903010a0898490c04b320"
+    },
+    {
+      "path": "assets/items/5225_art.png",
+      "source": "https://ro-hans.com/assets/items/5225_art.png",
+      "size": 6908,
+      "sha256": "e76daae973de6df0ce9fbeaadb86a5fdc0a5fd9ab98894ee3e67e3dc7cb71640",
+      "git_blob_sha1": "170f563aea601258929e27cb84a22a13ef82d463"
+    },
+    {
+      "path": "assets/items/5226.png",
+      "source": "https://ro-hans.com/assets/items/5226.png",
+      "size": 578,
+      "sha256": "a9a6f0c2b8b1bbcb454d495e743f0d26e51d5ffc6592c76019f63e7a497fe106",
+      "git_blob_sha1": "ad2ff8e2a6151b34a6fde83aace05c84d481a174"
+    },
+    {
+      "path": "assets/items/5226_art.png",
+      "source": "https://ro-hans.com/assets/items/5226_art.png",
+      "size": 4306,
+      "sha256": "0cc5ab275f2d34f69f0d6277dc1299aa1f44c27b414cfbc6ba528b901004f8c4",
+      "git_blob_sha1": "517fed73428c249b9ac70a0264c04602807b0d01"
+    },
+    {
+      "path": "assets/items/5227.png",
+      "source": "https://ro-hans.com/assets/items/5227.png",
+      "size": 426,
+      "sha256": "c650688d7d8ab6ee12d962b91f9b20311de82b8f97e9d938465aa1f6f92044f3",
+      "git_blob_sha1": "bee5d935faf43d751c7c9e44afd86329c9ad1512"
+    },
+    {
+      "path": "assets/items/5227_art.png",
+      "source": "https://ro-hans.com/assets/items/5227_art.png",
+      "size": 4159,
+      "sha256": "49c42352e9b95164f710e4a93b3990e6c407409b60e8d5926eb789e1cd8f9fd7",
+      "git_blob_sha1": "433dfe0593929810b8028eeca7603749e0bc36e7"
+    },
+    {
+      "path": "assets/items/5252_art.png",
+      "source": "https://ro-hans.com/assets/items/5252_art.png",
+      "size": 9603,
+      "sha256": "d474edbde8385a01e27f0a4ca1e6b4e2629313090732a5a05b119519974ca74e",
+      "git_blob_sha1": "71e9587c7e5367f36575e046e8a698289cffefba"
+    },
+    {
+      "path": "assets/items/5263.png",
+      "source": "https://ro-hans.com/assets/items/5263.png",
+      "size": 1047,
+      "sha256": "fe9339d9514adc0ad3001ab8fc3bbfe74e170fec9f00b45525f2b710859577fb",
+      "git_blob_sha1": "3354d729b6af4aa2988f9c2efffbab2d032deec9"
+    },
+    {
+      "path": "assets/items/5263_art.png",
+      "source": "https://ro-hans.com/assets/items/5263_art.png",
+      "size": 9524,
+      "sha256": "a1d029cb375bf4bc166969e7ce9688e4b44c2582db23d1c5ecf7ccfc5ce37df8",
+      "git_blob_sha1": "c7e1ff378755b3455e1c185eef7b867dfe699fdb"
+    },
+    {
+      "path": "assets/items/5271.png",
+      "source": "https://ro-hans.com/assets/items/5271.png",
+      "size": 990,
+      "sha256": "e215b1db2c24928a54f44c2843d89d020b1845884f147e6dbb88e04229397fe3",
+      "git_blob_sha1": "8e5bc3bd56582d0259701a3b0b8a8422229e1ae4"
+    },
+    {
+      "path": "assets/items/5271_art.png",
+      "source": "https://ro-hans.com/assets/items/5271_art.png",
+      "size": 7798,
+      "sha256": "4b42619a967b7f634b0b8d2043f37b7fa5913bf240c1bef7accb2e2976eeaea7",
+      "git_blob_sha1": "fafd6191926234bf56572424f829f641d28a6d15"
+    },
+    {
+      "path": "assets/items/5284.png",
+      "source": "https://ro-hans.com/assets/items/5284.png",
+      "size": 872,
+      "sha256": "21928778c15ec40b9fb894fc06a5e00d5a34f5d7b825a437b4526f9fcf8bfd32",
+      "git_blob_sha1": "000c4649caf1f210aafa3088f8200f5ff8b2ac16"
+    },
+    {
+      "path": "assets/items/5284_art.png",
+      "source": "https://ro-hans.com/assets/items/5284_art.png",
+      "size": 7840,
+      "sha256": "43a6082bc953e219f71b2225291834511be8b9f75d9a4700740d103e5f9b50c0",
+      "git_blob_sha1": "4add0e3ef666516b1eb828e5e93192e6879f10d4"
+    },
+    {
+      "path": "assets/items/5292.png",
+      "source": "https://ro-hans.com/assets/items/5292.png",
+      "size": 869,
+      "sha256": "0712b5f36522fc5e96e3e5f184eac92fd996f453808b571606d6db3dd2768686",
+      "git_blob_sha1": "61fbb74c15c41c718100c8fc7b998c1db48f0fd2"
+    },
+    {
+      "path": "assets/items/5292_art.png",
+      "source": "https://ro-hans.com/assets/items/5292_art.png",
+      "size": 6869,
+      "sha256": "30f4765b8a9712dde5b3b55915af339b98489ba5897a226b363d8244aa3f8c1a",
+      "git_blob_sha1": "a7d4b3fe1e19c545de06a4bfe118735420919f20"
+    },
+    {
+      "path": "assets/items/5293.png",
+      "source": "https://ro-hans.com/assets/items/5293.png",
+      "size": 768,
+      "sha256": "8de916dbe7fec1f0d7c0fb74394dde29d0c0935b81fd28816e79047f491b42cb",
+      "git_blob_sha1": "23497467be1efe80e63a78fb6c76f01f87fad370"
+    },
+    {
+      "path": "assets/items/5293_art.png",
+      "source": "https://ro-hans.com/assets/items/5293_art.png",
+      "size": 6774,
+      "sha256": "5b9ae0e0774cc196378e7579d9a3d4e6cf3e5b43b1d9c67752497f410ee6bdcb",
+      "git_blob_sha1": "82bf33f6415dc581f8a00262462a8c8e876fc5d5"
+    },
+    {
+      "path": "assets/items/5302.png",
+      "source": "https://ro-hans.com/assets/items/5302.png",
+      "size": 902,
+      "sha256": "e2d6783cbaf244dd770a195726a2ed12da27527958acb2e3902cc410ba5fbcb4",
+      "git_blob_sha1": "17a2aec6a504be49efd4fe3ec15a3d6e015a5eea"
+    },
+    {
+      "path": "assets/items/5302_art.png",
+      "source": "https://ro-hans.com/assets/items/5302_art.png",
+      "size": 7199,
+      "sha256": "c37550c9507a58d22a3b16efbcd8b22cf3ec41b9cae87d5c84a0bfa5d183ec12",
+      "git_blob_sha1": "c1226304bb7ccc9ed054620d0b7ca35c0d6f75e2"
+    },
+    {
+      "path": "assets/items/5362.png",
+      "source": "https://ro-hans.com/assets/items/5362.png",
+      "size": 374,
+      "sha256": "4737add6638d055c6306f1e3fe0986ed03200c838fdea79cfedb25f3903bca90",
+      "git_blob_sha1": "f6229025b90deff933dcb93b92a879c0422f1499"
+    },
+    {
+      "path": "assets/items/5362_art.png",
+      "source": "https://ro-hans.com/assets/items/5362_art.png",
+      "size": 10487,
+      "sha256": "0fb134dc841d1f2823e93064afc9ba7559dc832f730ba8c1ee722291a7e47ce3",
+      "git_blob_sha1": "d831a20531556c2b0b46bfac6b22102c08f941a7"
+    },
+    {
+      "path": "assets/items/5367_art.png",
+      "source": "https://ro-hans.com/assets/items/5367_art.png",
+      "size": 6633,
+      "sha256": "75dc4b2ac55752d1bd9f44039bea450eb75899a2334cb0513e89cf4615b03681",
+      "git_blob_sha1": "129e4a718437a4e8414de595f3ac4f020597757f"
+    },
+    {
+      "path": "assets/items/5371.png",
+      "source": "https://ro-hans.com/assets/items/5371.png",
+      "size": 656,
+      "sha256": "44b7eefd9ddba45bb5903a8dc7cd926231b81424f9c2371c5bba5c26c6563b7f",
+      "git_blob_sha1": "4d9eee3a856e45174d448ae30352e57336e22f27"
+    },
+    {
+      "path": "assets/items/5371_art.png",
+      "source": "https://ro-hans.com/assets/items/5371_art.png",
+      "size": 3827,
+      "sha256": "4c90ac87038b1c2bdaf4288369384eec846daca7bbc232935ca332d0fd132182",
+      "git_blob_sha1": "1b6b6dceaa71f3ed4f4c5e447b882c15bf8bd865"
+    },
+    {
+      "path": "assets/items/5381.png",
+      "source": "https://ro-hans.com/assets/items/5381.png",
+      "size": 902,
+      "sha256": "1656d27720d408bbfd63a48bc0ddbd5fa5afb20c02adf24c18f0f1550ac293d2",
+      "git_blob_sha1": "7fe1f6fb10b9a4b72a09e63439df17ca10544c89"
+    },
+    {
+      "path": "assets/items/5381_art.png",
+      "source": "https://ro-hans.com/assets/items/5381_art.png",
+      "size": 6283,
+      "sha256": "185dd55ff5f5db4f3274ab1cc15526847b89c163f9f4f604d7b1e6d08a4edaf3",
+      "git_blob_sha1": "4157ee88e8695142858ca9b64f5b50a70a86f953"
+    },
+    {
+      "path": "assets/items/5382.png",
+      "source": "https://ro-hans.com/assets/items/5382.png",
+      "size": 1007,
+      "sha256": "9266f30293f9fbc5ac47a99a6f6c7059c141a0b5cb48e3d80d100bd8f4a81b02",
+      "git_blob_sha1": "8f7841c5fbae81ddec4b249d227b5bf5687465ad"
+    },
+    {
+      "path": "assets/items/5382_art.png",
+      "source": "https://ro-hans.com/assets/items/5382_art.png",
+      "size": 7675,
+      "sha256": "6983e244d29ee476d126b0da7232eb89be519c0a1b64127d6ade9edc2f5d3b0c",
+      "git_blob_sha1": "789136ff178d5f6baefe54c6e5a37b78d28739a1"
+    },
+    {
+      "path": "assets/items/5384.png",
+      "source": "https://ro-hans.com/assets/items/5384.png",
+      "size": 766,
+      "sha256": "db1c24008b32b4a40f4f8b7bb4668441cb2b772401cb1f7cfff6b64c0e44ea7e",
+      "git_blob_sha1": "8ae93f359a53c83964719c37381d9f8248f6e711"
+    },
+    {
+      "path": "assets/items/5384_art.png",
+      "source": "https://ro-hans.com/assets/items/5384_art.png",
+      "size": 6783,
+      "sha256": "003f6cc4a81517cdfb34657f6146c53ad7b6566b9d75a70ba31512e4597e19df",
+      "git_blob_sha1": "cbb41cf550e77176482547410f0391ffa0541ac4"
+    },
+    {
+      "path": "assets/items/5398.png",
+      "source": "https://ro-hans.com/assets/items/5398.png",
+      "size": 795,
+      "sha256": "e5c4f0c6bb7d5700f3e4222a6ab8477db3e9eecedd337bb732bcdd92564788ea",
+      "git_blob_sha1": "82e33c9af860e71525b1e74576e9e23097c1418c"
+    },
+    {
+      "path": "assets/items/5398_art.png",
+      "source": "https://ro-hans.com/assets/items/5398_art.png",
+      "size": 7251,
+      "sha256": "2a8727ea02567c2c517f09f2321eb28e9f4986fd3c681cb0730ea53fbf7afcf3",
+      "git_blob_sha1": "7c18fd42333f7bc1f0a8f61bfe49472cbbda6b0f"
+    },
+    {
+      "path": "assets/items/5420.png",
+      "source": "https://ro-hans.com/assets/items/5420.png",
+      "size": 1046,
+      "sha256": "862c17b746139b2da4a36a65283c904c4a89db1f34a36fea45e7449f17902ca1",
+      "git_blob_sha1": "8ea9307d7a55c1fb6f6524e99166ae59422aa65e"
+    },
+    {
+      "path": "assets/items/5420_art.png",
+      "source": "https://ro-hans.com/assets/items/5420_art.png",
+      "size": 10202,
+      "sha256": "caf6c8a250cfd89be5d60d0904331fb9c3d651d7f1112e29acb5859daeae129f",
+      "git_blob_sha1": "e4a2f54662252534e73405b45002048c4ce92296"
+    },
+    {
+      "path": "assets/items/5421.png",
+      "source": "https://ro-hans.com/assets/items/5421.png",
+      "size": 472,
+      "sha256": "916850df493c31377680d8e92e7977145163e7f1184089057978ec0cb76b3d95",
+      "git_blob_sha1": "79447aa14d72969a8268d47c6a2288a1c927e84d"
+    },
+    {
+      "path": "assets/items/5421_art.png",
+      "source": "https://ro-hans.com/assets/items/5421_art.png",
+      "size": 8633,
+      "sha256": "6768cd19163630da298a4165261ed000cce213854989a5ec6b2daf48cfda9571",
+      "git_blob_sha1": "0207acb22cb55c47ba42ad0b2f686765bd8c39a6"
+    },
+    {
+      "path": "assets/items/5436.png",
+      "source": "https://ro-hans.com/assets/items/5436.png",
+      "size": 762,
+      "sha256": "cf47f809c3a07f1d686804c5ba007d0b88fd5ee09edd92f8e3aa2552748f0739",
+      "git_blob_sha1": "a28debe95f86c40a56f36af248473235261b1de5"
+    },
+    {
+      "path": "assets/items/5436_art.png",
+      "source": "https://ro-hans.com/assets/items/5436_art.png",
+      "size": 7315,
+      "sha256": "ec5ce1731d69a67be50fc4a20d22fec0b6f9c7af55135736ac1b63f8d3ac76b1",
+      "git_blob_sha1": "6b82e885180956324ea8345a9139b26f5c8634a6"
+    },
+    {
+      "path": "assets/items/5441.png",
+      "source": "https://ro-hans.com/assets/items/5441.png",
+      "size": 479,
+      "sha256": "b21c5b4b338953eec190c0d039ac1b29617fa3e8d5584a95c8b27708ef6bde26",
+      "git_blob_sha1": "95dd3b444d16716215c7daf6ed12616b07dffd79"
+    },
+    {
+      "path": "assets/items/5441_art.png",
+      "source": "https://ro-hans.com/assets/items/5441_art.png",
+      "size": 3888,
+      "sha256": "12c6cf2225cb8ac5706f393749d28f3a6e71a3f72298ab9b414051784b22d08c",
+      "git_blob_sha1": "b60c693199535cf8d096e44aa75f2aecc3883965"
+    },
+    {
+      "path": "assets/items/5445.png",
+      "source": "https://ro-hans.com/assets/items/5445.png",
+      "size": 285,
+      "sha256": "49750796fe7024d5ff7819d6d97b48da77a16de449125e036fc9566db3e4c16c",
+      "git_blob_sha1": "74dc82e5fe1a13a9be217a5ea343a77a701d0d00"
+    },
+    {
+      "path": "assets/items/5445_art.png",
+      "source": "https://ro-hans.com/assets/items/5445_art.png",
+      "size": 3476,
+      "sha256": "22a6500c717ce53a11da2d603b91470cfafdb65e303a84a80621e1e9b298742a",
+      "git_blob_sha1": "05966cd0b72b7e6f02a4a236217757556bffed8e"
+    },
+    {
+      "path": "assets/items/5457.png",
+      "source": "https://ro-hans.com/assets/items/5457.png",
+      "size": 712,
+      "sha256": "26ac547a793c05c924787b1c879d0a03dd5df242f672ef56a6362df8c22f5f99",
+      "git_blob_sha1": "0a873e660384da39357f17581bbb170287512d27"
+    },
+    {
+      "path": "assets/items/5457_art.png",
+      "source": "https://ro-hans.com/assets/items/5457_art.png",
+      "size": 4029,
+      "sha256": "e5407770e16128f14cc75e5e50b7d32392d41220baea9611cce2ce6d638f25d9",
+      "git_blob_sha1": "89efe69a78a06711d665b5e95ddcecf191826bad"
+    },
+    {
+      "path": "assets/items/5482.png",
+      "source": "https://ro-hans.com/assets/items/5482.png",
+      "size": 738,
+      "sha256": "9ded4a6b7d5d7cacc3247ba84a7d32a06b641fb8efa1f0594e7bbb3af50b6201",
+      "git_blob_sha1": "a33228ce455c6f53b1b6fcd70a7f781189a150f2"
+    },
+    {
+      "path": "assets/items/5482_art.png",
+      "source": "https://ro-hans.com/assets/items/5482_art.png",
+      "size": 9493,
+      "sha256": "5467762bb9bafa58d6a94bcdf6e161594ed72a2406af694b0ed860fa13da404b",
+      "git_blob_sha1": "e3c5bd3cba7395837b2511d5f76da6eec60e525f"
+    },
+    {
+      "path": "assets/items/5495.png",
+      "source": "https://ro-hans.com/assets/items/5495.png",
+      "size": 988,
+      "sha256": "e6b553d8a91b81ec54ede738ce6a6a4229308d52a54189d30a1cd80afa750541",
+      "git_blob_sha1": "1559a356b20332daab31ef99d82ce78f7797080b"
+    },
+    {
+      "path": "assets/items/5495_art.png",
+      "source": "https://ro-hans.com/assets/items/5495_art.png",
+      "size": 5728,
+      "sha256": "f2a5d6ce40d0138fe615596df05a2a8e75214a4b56e9613288670689eaa18957",
+      "git_blob_sha1": "0aae42d01406c9d2ac8e4dd783e7e427eedc805c"
+    },
+    {
+      "path": "assets/items/5497.png",
+      "source": "https://ro-hans.com/assets/items/5497.png",
+      "size": 905,
+      "sha256": "dc9e893fe11a8f8c023052715200add80d693c745ab76ea802cd37fa5e684c09",
+      "git_blob_sha1": "a2decba51da968ed4c22bccbd4d2ee7c40d1e3c8"
+    },
+    {
+      "path": "assets/items/5497_art.png",
+      "source": "https://ro-hans.com/assets/items/5497_art.png",
+      "size": 5532,
+      "sha256": "0692a746dc29a9d22deb42e349b88d5abd5d6bd6ad423c6d4512470ff6a37f42",
+      "git_blob_sha1": "3015d69d67ca09a529b7e48e0abe2529e50faad7"
+    },
+    {
+      "path": "assets/items/5502.png",
+      "source": "https://ro-hans.com/assets/items/5502.png",
+      "size": 1092,
+      "sha256": "179b8a3e74065dddb0ef4cb8b843a88a67925f6df9c8be5ac1ae709450ca8eef",
+      "git_blob_sha1": "acdd8c3267d2011ad32da8b1364b68ac781d13d7"
+    },
+    {
+      "path": "assets/items/5502_art.png",
+      "source": "https://ro-hans.com/assets/items/5502_art.png",
+      "size": 5410,
+      "sha256": "1cfb105d49fa504f38d2ac0757841f623de96cc9aea800ff72e44a03bca8848f",
+      "git_blob_sha1": "33263dd329860c7731e2c5e497c39485e9178b67"
+    },
+    {
+      "path": "assets/items/5531_art.png",
+      "source": "https://ro-hans.com/assets/items/5531_art.png",
+      "size": 8950,
+      "sha256": "f9c3b815773e2d5cda64d1084dd08c33d045334d0d925210a044af01a48f3288",
+      "git_blob_sha1": "ca1c8eb68324dceba983e3f6eb1de40f0dc906a0"
+    },
+    {
+      "path": "assets/items/5548.png",
+      "source": "https://ro-hans.com/assets/items/5548.png",
+      "size": 626,
+      "sha256": "fca63a04312e3af87158895088b8783787cfe0137233d2815d786f87b934a89c",
+      "git_blob_sha1": "db00be722dc3cbf02a5d10a6f40dc218a8a4526c"
+    },
+    {
+      "path": "assets/items/5548_art.png",
+      "source": "https://ro-hans.com/assets/items/5548_art.png",
+      "size": 3980,
+      "sha256": "95e3f534492579b4f623debdc3dd67d50203ce4b3e8130aac588f99ddc953d95",
+      "git_blob_sha1": "ec6bd2274f85162dc243dc498b0fb3730bf48a4e"
+    },
+    {
+      "path": "assets/items/5573.png",
+      "source": "https://ro-hans.com/assets/items/5573.png",
+      "size": 284,
+      "sha256": "7f08179a7a1f2a26f6783ea8c20af4ea4530bd1c8a18faa879293c3591063492",
+      "git_blob_sha1": "6ad7297f0030ff372cdd2e259280a5085e200e42"
+    },
+    {
+      "path": "assets/items/5573_art.png",
+      "source": "https://ro-hans.com/assets/items/5573_art.png",
+      "size": 2662,
+      "sha256": "37e2e0561d37037a5b29904e03a69fc5512b1b7292b86f07724d2d0bdaa55ad0",
+      "git_blob_sha1": "b83c0da3415c5a81c915c318d8ef8323c9771775"
+    },
+    {
+      "path": "assets/items/5579.png",
+      "source": "https://ro-hans.com/assets/items/5579.png",
+      "size": 685,
+      "sha256": "3c35195ae4aef44038a6abce45997b2454c1f7fc6b6978191ca1ac17ef88f9f7",
+      "git_blob_sha1": "a4f9937a650ca8d460c55e908645d77448d27b8e"
+    },
+    {
+      "path": "assets/items/5579_art.png",
+      "source": "https://ro-hans.com/assets/items/5579_art.png",
+      "size": 8601,
+      "sha256": "ce6030fe81fba4243d7ce98986b90e9472a8edd70113ab9616a2a0bdddfe0b6f",
+      "git_blob_sha1": "78172bb041e957575cf0b120ae00515bc53dfd14"
+    },
+    {
+      "path": "assets/items/5594.png",
+      "source": "https://ro-hans.com/assets/items/5594.png",
+      "size": 285,
+      "sha256": "fd9f81197db5179689582c9e98a65b54c080817f8720928097dbcb459362a96c",
+      "git_blob_sha1": "025119bdcd4b7aac27fff21d51629d1eca6b8d71"
+    },
+    {
+      "path": "assets/items/5594_art.png",
+      "source": "https://ro-hans.com/assets/items/5594_art.png",
+      "size": 7086,
+      "sha256": "e419f922d439219ea11aeada3961b7b7ca47df88fc9bc5523d8ce8aa340fcd58",
+      "git_blob_sha1": "2582f32079760dcd70f425c8ac21d1cefa6f273b"
+    },
+    {
+      "path": "assets/items/560004.png",
+      "source": "https://ro-hans.com/assets/items/560004.png",
+      "size": 633,
+      "sha256": "db34351892bfea52fad30e7176f7bda3efef3964a9529f5b66581dc5b199c1f0",
+      "git_blob_sha1": "44fce00b59c2128631899f3bc4aa54eb47813549"
+    },
+    {
+      "path": "assets/items/560004_art.png",
+      "source": "https://ro-hans.com/assets/items/560004_art.png",
+      "size": 9456,
+      "sha256": "7f8d18a9af441fb3ff1f8360f5de71da250deee2b14410ace82a36e8aa70fd17",
+      "git_blob_sha1": "a22de5ac556026efdc87c24b224760a0a62c96c4"
+    },
+    {
+      "path": "assets/items/560072.png",
+      "source": "https://ro-hans.com/assets/items/560072.png",
+      "size": 992,
+      "sha256": "d804faef3711842da5d7078e9ffc136cc97a7a0229deb54b608ca81c558e77ae",
+      "git_blob_sha1": "7df7294299407578e75e6fe3294b37e462f916a9"
+    },
+    {
+      "path": "assets/items/560072_art.png",
+      "source": "https://ro-hans.com/assets/items/560072_art.png",
+      "size": 14719,
+      "sha256": "4dfe6db6752a809c35c74f43a119e3e99312913cf1d126ec9246e1dfe1ef6f92",
+      "git_blob_sha1": "6f1dc7b97c3f1e9247eddfa344736a64c95e0c91"
+    },
+    {
+      "path": "assets/items/5654.png",
+      "source": "https://ro-hans.com/assets/items/5654.png",
+      "size": 939,
+      "sha256": "23833991c7dced591667645c6ebd9a76fa52bb5ef276f4e2555a070c3335e15d",
+      "git_blob_sha1": "dfc33751bf6dbfb917682bf0d03035855643601c"
+    },
+    {
+      "path": "assets/items/5654_art.png",
+      "source": "https://ro-hans.com/assets/items/5654_art.png",
+      "size": 10045,
+      "sha256": "b5e79c9d23674ffeaf9fe855e460b18a7cf36717f888b4a40613a0450e0c682e",
+      "git_blob_sha1": "43e35c48015ac69d02dcfed06459976499b13e31"
+    },
+    {
+      "path": "assets/items/5690.png",
+      "source": "https://ro-hans.com/assets/items/5690.png",
+      "size": 520,
+      "sha256": "e776b55eaf49e9e0ed5185072a5688be3f99ab2d6fefbd8046a72feba281ee3e",
+      "git_blob_sha1": "5a6d136ca5fb171a6ce1adadb1c6b0d2476b0ea6"
+    },
+    {
+      "path": "assets/items/5690_art.png",
+      "source": "https://ro-hans.com/assets/items/5690_art.png",
+      "size": 6146,
+      "sha256": "9d1879cb22ec578eac19f8e4ccd6b108adc3a810560a42a5bf0af4aa76597913",
+      "git_blob_sha1": "4f827018f087fac898892b163672da0d2e3c6a48"
+    },
+    {
+      "path": "assets/items/570002.png",
+      "source": "https://ro-hans.com/assets/items/570002.png",
+      "size": 1038,
+      "sha256": "9d326c7eeb7881d771e4ae9f386427e9e0af98a9bc068b7e3fcac30c571072ed",
+      "git_blob_sha1": "301db8351e1b35a2c9ce773e2991b815515b2e15"
+    },
+    {
+      "path": "assets/items/570002_art.png",
+      "source": "https://ro-hans.com/assets/items/570002_art.png",
+      "size": 10579,
+      "sha256": "514e7dd091f00a574b505ce8c7943ab41904df3b4808f8add9cae12d698bf881",
+      "git_blob_sha1": "5dac69244cf10dea307b84887cf8868cb7c986e2"
+    },
+    {
+      "path": "assets/items/5738.png",
+      "source": "https://ro-hans.com/assets/items/5738.png",
+      "size": 987,
+      "sha256": "e55046db972a2ec397fbeef9c3c47dffc832900cbbb7eb85a708ef62b7135b6c",
+      "git_blob_sha1": "1c2f85e993b1820d8df2e4ccff9c6442e8f656de"
+    },
+    {
+      "path": "assets/items/5738_art.png",
+      "source": "https://ro-hans.com/assets/items/5738_art.png",
+      "size": 10121,
+      "sha256": "1013972dd8c9d8eba0639fb17e168d13e3a5dccf2ec0c45da2652d60aabe5cc4",
+      "git_blob_sha1": "d380b43a206b29e55d3d884fd8c717c6c4cf2e98"
+    },
+    {
+      "path": "assets/items/5742.png",
+      "source": "https://ro-hans.com/assets/items/5742.png",
+      "size": 778,
+      "sha256": "a3ad9b5ab61af08c65e58c959338e92e511d01fbfbc06484d32c7233d92a6042",
+      "git_blob_sha1": "303bae26f274c7eb92f9e12acc1121256aecb6a2"
+    },
+    {
+      "path": "assets/items/5742_art.png",
+      "source": "https://ro-hans.com/assets/items/5742_art.png",
+      "size": 9049,
+      "sha256": "56b8de9981ddf15b5d69c38fdf274f95dd97ca747c6b3e1afc09ec0650fd6f5b",
+      "git_blob_sha1": "c538bff4629f64a5f5dfe2551aa5df61cd5686c6"
+    },
+    {
+      "path": "assets/items/5788.png",
+      "source": "https://ro-hans.com/assets/items/5788.png",
+      "size": 261,
+      "sha256": "fdff6c5168e968bb780bdc439fbc2b8dc73356d05a9456522e0bbda139d96f90",
+      "git_blob_sha1": "cd13c50c4f491212d29fb220c949e15e30a7dc78"
+    },
+    {
+      "path": "assets/items/5788_art.png",
+      "source": "https://ro-hans.com/assets/items/5788_art.png",
+      "size": 4978,
+      "sha256": "d4eb6087b910132f0ccba9e3080ca544d94ced56514dcf0135214b7f96a28b00",
+      "git_blob_sha1": "a4c9f0c55d98f321023e1b8d587003a55e8c5115"
+    },
+    {
+      "path": "assets/items/5808.png",
+      "source": "https://ro-hans.com/assets/items/5808.png",
+      "size": 770,
+      "sha256": "0f5037acf5d8dbe8b4eeb89d16e188c7b02cffe18ac99c2faf1ede00ee3df99d",
+      "git_blob_sha1": "358cda9615a68ecd61fb1df2ee70440537dadf2e"
+    },
+    {
+      "path": "assets/items/5808_art.png",
+      "source": "https://ro-hans.com/assets/items/5808_art.png",
+      "size": 7117,
+      "sha256": "aaf6505a382e85a4f315c446ef0db51518490056d5419bbe8570ae8dcc96608e",
+      "git_blob_sha1": "248e12220621dc1f0fccb654341b1ef7271d006f"
+    },
+    {
+      "path": "assets/items/5811.png",
+      "source": "https://ro-hans.com/assets/items/5811.png",
+      "size": 355,
+      "sha256": "6920396a270cfd48f584fd3166df76c3dcb92275c001c834ac509df6e7e5e98d",
+      "git_blob_sha1": "348c2caabb70a1fbfb52b2321e29ee66ce8364d6"
+    },
+    {
+      "path": "assets/items/5811_art.png",
+      "source": "https://ro-hans.com/assets/items/5811_art.png",
+      "size": 3091,
+      "sha256": "f0cff96e7698fcc7841efbefa57fa55786b90c1d84a5e0c2d227df74bdbd5f88",
+      "git_blob_sha1": "4fc927604a20c87990d2bb360d3f9ebe7e46e20e"
+    },
+    {
+      "path": "assets/items/650047.png",
+      "source": "https://ro-hans.com/assets/items/650047.png",
+      "size": 1261,
+      "sha256": "5bd86d1e88770916abd4a07b50e06da437779cad5df55ed96a75a51f27a11875",
+      "git_blob_sha1": "8dd6b241baaa5f655729580ee47c9d548f633893"
+    },
+    {
+      "path": "assets/items/650047_art.png",
+      "source": "https://ro-hans.com/assets/items/650047_art.png",
+      "size": 11673,
+      "sha256": "c7d078ec9da135dee61173d0c807f23def552d3533c3dc533504dfd2cea2a66f",
+      "git_blob_sha1": "c04ccece3efd06979bc926739a70c44313c351bc"
+    },
+    {
+      "path": "assets/items/800042.png",
+      "source": "https://ro-hans.com/assets/items/800042.png",
+      "size": 1024,
+      "sha256": "091b0419814cd602e5d2f8998aa93eb82f681372e23eb83ea9681ae7051f773d",
+      "git_blob_sha1": "8cd18e8e8c6a371c8b59212b8037bf07807aac85"
+    },
+    {
+      "path": "assets/items/800042_art.png",
+      "source": "https://ro-hans.com/assets/items/800042_art.png",
+      "size": 13093,
+      "sha256": "92c235dfe7a2105b126f1e386dfda4143dd6ae4d533f7d5b4533639520755c55",
+      "git_blob_sha1": "0fd12d37fb57f199227b569b83059403f2826c1f"
     }
   ]
 }
