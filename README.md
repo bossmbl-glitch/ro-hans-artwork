@@ -1,2 +1,13 @@
-# ro-hans-artwork
-HANS wiki artwork archive — authorized images and source attribution. No game code, audio or personal data.
+# HANS 圖片素材倉庫 / Artwork archive
+
+供 JERRY 私人維基圖鑑使用。圖片版權歸原權利人；本倉庫不另授予第三方轉載權。
+來源：[HANS 官方網站](https://ro-hans.com/)。
+
+## 目前狀態（2026-12-30）
+- 按已核對的圖鑑 ID 及檔名建立 3,687 個不重複候選路徑。
+- 裝備 1,746 個（圖示、大圖），卡片 482 個，技能／天賦 1,459 個。
+- **實際 PNG 已上傳：0。** 來源端下載回傳 HTTP 403，待取得授權的原始圖檔包。
+- `candidates/` 下僅是圖片檔名索引，不代表圖片已取得、可用或存在於本倉庫。
+- 取得後需驗證 PNG 格式、來源、版本、SHA-256，再保存到 `assets/items/`、`assets/cards/`、`assets/icons/`。不放遊戲程式、音樂、音效、個人資料或技能公式。
+
+參考圖鑑資料快照：0.38.0。技能及天賦圖示索引採既有版本對照，不混用 JERRY 遊戲數值。
